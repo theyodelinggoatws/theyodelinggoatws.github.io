@@ -60,11 +60,11 @@ function Gallery() {
   }
 
   return (
-    <section className="py-20 px-4 bg-rustic-300 relative rustic-overlay">
+    <section className="py-20 px-4 bg-plum-100 relative rustic-overlay">
       <div className="max-w-7xl mx-auto">
         <h2 
           ref={titleRef}
-          className={`text-4xl md:text-5xl font-display font-bold text-center mb-12 text-rustic-800 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`text-4xl md:text-5xl font-display font-bold text-center mb-12 text-rustic-200 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           Gallery
         </h2>

@@ -118,27 +118,27 @@ function GalleryPage() {
   }
 
   return (
-    <div className="min-h-screen bg-rustic-50">
+    <div className="min-h-screen bg-rustic-600">
       <Navigation />
       
       <main className="pt-24 md:pt-28">
         {/* Hero Section */}
-        <section className="py-20 px-4 bg-gradient-to-b from-rustic-100 to-rustic-50">
+        <section className="py-20 px-4 bg-rustic-600">
           <div className="max-w-6xl mx-auto text-center">
             <h1 
               ref={titleRef}
-              className={`text-5xl md:text-7xl font-display font-bold mb-8 text-rustic-800 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`text-5xl md:text-7xl font-display font-bold mb-8 text-rustic-100 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
             >
               Gallery
             </h1>
-            <p className={`text-xl md:text-2xl text-rustic-700 font-serif leading-relaxed max-w-4xl mx-auto transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: '0.2s' }}>
+            <p className={`text-xl md:text-2xl text-rustic-100 font-serif leading-relaxed max-w-4xl mx-auto transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: '0.2s' }}>
               A glimpse into the magic of our shows - the music, the community, and the moments that make The Yodeling Goat special.
             </p>
           </div>
         </section>
 
         {/* Gallery Grid */}
-        <section className="py-20 px-4 bg-rustic-50 relative rustic-overlay">
+        <section className="py-20 px-4 bg-plum-100 relative rustic-overlay">
           <div className="max-w-7xl mx-auto">
             {/* View Toggle - Mobile Only - Sticky */}
             <div className="sticky top-20 z-40 flex justify-end mb-6 md:hidden">
@@ -199,12 +199,12 @@ function GalleryPage() {
         {/* Additional Content */}
         <section className="py-20 px-4 bg-white">
           <div className="max-w-4xl mx-auto">
-            <div className="bg-rustic-50/50 rounded-2xl p-8 md:p-12 border-2 border-rustic-200/50">
-              <h2 className="text-3xl md:text-4xl font-display font-bold mb-6 text-rustic-800 text-center">
+            <div className="bg-olive-50 rounded-2xl p-8 md:p-12 border-2 border-rustic-200/50">
+              <h2 className="text-3xl md:text-4xl font-display font-bold mb-6 text-rustic-100 text-center">
                 Share Your Moments
               </h2>
-              <p className="text-lg md:text-xl text-rustic-700 font-serif leading-relaxed text-center">
-                Have photos from a show? Tag us on Instagram <span className="font-semibold text-terracotta-700">@the_yodeling_goat</span> 
+              <p className="text-lg md:text-xl text-rustic-100 font-serif leading-relaxed text-center">
+                Have photos from a show? Tag us on Instagram <span className="font-semibold text-olive-10">@the_yodeling_goat </span> 
                 and we might feature them here! We love seeing how our community experiences the music.
               </p>
             </div>

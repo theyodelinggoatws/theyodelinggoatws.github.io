@@ -18,7 +18,7 @@ function VenuePage() {
   const [card4Ref, isCard4Visible] = useScrollAnimation({ threshold: 0.1 })
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-rustic-50">
       <Navigation />
       
       <main className="pt-24 md:pt-28">
@@ -82,8 +82,8 @@ function VenuePage() {
                   
                   <div className="p-6 md:p-8 relative z-10 h-full flex flex-col">
                     <div className="flex items-center gap-4 mb-4">
-                      <div className="bg-gradient-to-br from-emerald-100 to-teal-200 rounded-lg p-3 border border-emerald-300/50 shadow-md">
-                        <TreePine className="text-emerald-700" size={28} />
+                      <div className="bg-olive-50 rounded-lg p-3 border border-emerald-300/50 shadow-md">
+                        <TreePine className="text-rustic-50" size={28} />
                       </div>
                       <h3 className="text-2xl md:text-3xl font-display font-bold text-rustic-800">Summer Shows</h3>
                     </div>
@@ -159,8 +159,8 @@ function VenuePage() {
                   
                   <div className="p-6 md:p-8 relative z-10 h-full flex flex-col">
                     <div className="flex items-center gap-4 mb-4">
-                      <div className="bg-gradient-to-br from-indigo-100 to-purple-200 rounded-lg p-3 border border-indigo-300/50 shadow-md">
-                        <Snowflake className="text-indigo-700" size={28} />
+                      <div className="bg-teal-100 rounded-lg p-3 border border-indigo-300/50 shadow-md">
+                        <Snowflake className="text-rustic-100" size={28} />
                       </div>
                       <h3 className="text-2xl md:text-3xl font-display font-bold text-rustic-800">Indoor Concerts</h3>
                     </div>
@@ -219,7 +219,7 @@ function VenuePage() {
         </section>
 
         {/* Venue Details */}
-        <section className="py-20 px-4 bg-white">
+        <section className="py-20 px-4 bg-rustic-300">
           <div className="max-w-6xl mx-auto">
             <h2 className="text-4xl md:text-5xl font-display font-bold text-center mb-16 text-rustic-800">
               Venue Information
@@ -229,16 +229,16 @@ function VenuePage() {
               {/* Parking */}
               <div 
                 ref={card1Ref}
-                className={`bg-rustic-50/50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
                 style={{ transitionDelay: '0.1s' }}
               >
                 <div className="flex items-center gap-4 mb-4">
-                  <div className="bg-gradient-to-br from-terracotta-100 to-terracotta-200 rounded-lg p-3 border border-terracotta-300/50">
-                    <Car className="text-terracotta-700" size={28} />
+                  <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-300/50">
+                    <Car className="text-rustic-100" size={28} />
                   </div>
-                  <h3 className="text-2xl font-display font-semibold text-rustic-800">Parking</h3>
+                  <h3 className="text-2xl font-display font-semibold text-rustic-100">Parking</h3>
                 </div>
-                <p className="text-rustic-700 font-serif text-lg leading-relaxed">
+                <p className="text-rustic-100 font-serif text-lg leading-relaxed">
                   Street parking is available in the surrounding neighborhood. Please be respectful of our neighbors 
                   and avoid blocking driveways or fire hydrants. We encourage carpooling when possible to minimize 
                   parking impact. If you're coming from out of town, consider using ride-sharing services.
@@ -248,16 +248,16 @@ function VenuePage() {
               {/* BYOB */}
               <div 
                 ref={card2Ref}
-                className={`bg-rustic-50/50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
                 style={{ transitionDelay: '0.2s' }}
               >
                 <div className="flex items-center gap-4 mb-4">
-                  <div className="bg-gradient-to-br from-terracotta-100 to-terracotta-200 rounded-lg p-3 border border-terracotta-300/50">
-                    <Wine className="text-terracotta-700" size={28} />
+                  <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-300/50">
+                    <Wine className="text-rustic-100" size={28} />
                   </div>
-                  <h3 className="text-2xl font-display font-semibold text-rustic-800">BYOB</h3>
+                  <h3 className="text-2xl font-display font-semibold text-rustic-100">BYOB</h3>
                 </div>
-                <p className="text-rustic-700 font-serif text-lg leading-relaxed">
+                <p className="text-rustic-100 font-serif text-lg leading-relaxed">
                   Bring your own beverages! We're a BYOB venue, so feel free to bring your favorite drinks. 
                   Please drink responsibly and clean up after yourself. We provide water and some light snacks, 
                   but you're welcome to bring your own food as well. Glass containers are discouraged for outdoor shows.
@@ -267,20 +267,20 @@ function VenuePage() {
               {/* Etiquette */}
               <div 
                 ref={card3Ref}
-                className={`bg-rustic-50/50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard3Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard3Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
                 style={{ transitionDelay: '0.3s' }}
               >
                 <div className="flex items-center gap-4 mb-4">
-                  <div className="bg-gradient-to-br from-terracotta-100 to-terracotta-200 rounded-lg p-3 border border-terracotta-300/50">
-                    <Users className="text-terracotta-700" size={28} />
+                  <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-300/50">
+                    <Users className="text-rustic-100" size={28} />
                   </div>
-                  <h3 className="text-2xl font-display font-semibold text-rustic-800">Venue Etiquette</h3>
+                  <h3 className="text-2xl font-display font-semibold text-rustic-100">Venue Etiquette</h3>
                 </div>
-                <p className="text-rustic-700 font-serif text-lg leading-relaxed mb-4">
+                <p className="text-rustic-100 font-serif text-lg leading-relaxed mb-4">
                   Please respect the performers and other attendees. This is a listening room experience, 
                   so we ask that conversations during performances be kept to a minimum.
                 </p>
-                <p className="text-rustic-700 font-serif text-lg leading-relaxed">
+                <p className="text-rustic-100 font-serif text-lg leading-relaxed">
                   We encourage you to arrive on time, silence your phones, and be present in the moment. 
                   The intimate setting allows for a special connection between artist and audience.
                 </p>
@@ -289,20 +289,20 @@ function VenuePage() {
               {/* Donations */}
               <div 
                 ref={card4Ref}
-                className={`bg-rustic-50/50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard4Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard4Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
                 style={{ transitionDelay: '0.4s' }}
               >
                 <div className="flex items-center gap-4 mb-4">
-                  <div className="bg-gradient-to-br from-terracotta-100 to-terracotta-200 rounded-lg p-3 border border-terracotta-300/50">
-                    <Music className="text-terracotta-700" size={28} />
+                  <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-300/50">
+                    <Music className="text-rustic-100" size={28} />
                   </div>
-                  <h3 className="text-2xl font-display font-semibold text-rustic-800">Donations</h3>
+                  <h3 className="text-2xl font-display font-semibold text-rustic-100">Donations</h3>
                 </div>
-                <p className="text-rustic-700 font-serif text-lg leading-relaxed mb-4">
+                <p className="text-rustic-100 font-serif text-lg leading-relaxed mb-4">
                   We ask for a $25 suggested donation, but no one is ever turned away for lack of funds. 
                   All money goes directly to the performing artists - we take nothing for ourselves.
                 </p>
-                <p className="text-rustic-700 font-serif text-lg leading-relaxed">
+                <p className="text-rustic-100 font-serif text-lg leading-relaxed">
                   Cash or Venmo accepted at the door. Your support helps us continue bringing great music 
                   to our community and ensures artists are fairly compensated for their work.
                 </p>
@@ -323,17 +323,15 @@ function VenuePage() {
             </h2>
             <div className="bg-white rounded-2xl p-8 md:p-12 shadow-xl border-2 border-rustic-200/50 relative overflow-hidden">
               {/* Subtle colorful border accent */}
-              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-cyan-400 via-blue-500 to-indigo-500"></div>
+              <div className="absolute top-0 left-0 right-0 h-1 bg-plum-100"></div>
               
               <div className="space-y-6">
                 <div className="flex gap-4">
                   <div className="flex-shrink-0">
-                    <div className="bg-gradient-to-br from-cyan-100 to-blue-200 rounded-full p-3 border border-cyan-300/50 shadow-md">
-                      <Home className="text-cyan-700" size={24} />
-                    </div>
+                    
                   </div>
                   <div>
-                    <h3 className="text-xl font-display font-semibold text-rustic-800 mb-2">Intimate Setting</h3>
+                    <h3 className="text-xl font-display font-semibold text-rustic-700 mb-2">Intimate Setting</h3>
                     <p className="text-rustic-700 font-serif">
                       Our venue is small and personal - typically 30-50 people per show. This creates an 
                       intimate atmosphere where you can truly connect with the music and the artists.
@@ -342,12 +340,10 @@ function VenuePage() {
                 </div>
                 <div className="flex gap-4">
                   <div className="flex-shrink-0">
-                    <div className="bg-gradient-to-br from-rose-100 to-pink-200 rounded-full p-3 border border-rose-300/50 shadow-md">
-                      <Music className="text-rose-700" size={24} />
-                    </div>
+                    
                   </div>
                   <div>
-                    <h3 className="text-xl font-display font-semibold text-rustic-800 mb-2">Diverse Lineup</h3>
+                    <h3 className="text-xl font-display font-semibold text-rustic-700 mb-2">Diverse Lineup</h3>
                     <p className="text-rustic-700 font-serif">
                       We feature a wide variety of genres - from folk and acoustic to indie, jazz, and beyond. 
                       Our goal is to showcase talented musicians and introduce our community to new sounds.
@@ -356,12 +352,10 @@ function VenuePage() {
                 </div>
                 <div className="flex gap-4">
                   <div className="flex-shrink-0">
-                    <div className="bg-gradient-to-br from-amber-100 to-orange-200 rounded-full p-3 border border-amber-300/50 shadow-md">
-                      <Users className="text-amber-700" size={24} />
-                    </div>
+                    
                   </div>
                   <div>
-                    <h3 className="text-xl font-display font-semibold text-rustic-800 mb-2">Community Focus</h3>
+                    <h3 className="text-xl font-display font-semibold text-rustic-700 mb-2">Community Focus</h3>
                     <p className="text-rustic-700 font-serif">
                       The Yodeling Goat is more than just a venue - it's a gathering place for music lovers. 
                       We foster a welcoming, inclusive environment where everyone feels at home.
@@ -374,9 +368,9 @@ function VenuePage() {
         </section>
 
         {/* Land Acknowledgement */}
-        <section className="py-20 px-4 bg-white">
+        <section className="py-20 px-4 bg-olive-50">
           <div className="max-w-4xl mx-auto">
-            <div className="bg-gradient-to-br from-rustic-50 to-terracotta-50/30 rounded-2xl p-8 md:p-12 shadow-xl border-2 border-rustic-200/50 relative overflow-hidden">
+            <div className="bg-rustic-50  rounded-2xl p-8 md:p-12 shadow-xl border-2 border-rustic-200/50 relative overflow-hidden">
               {/* Decorative corner elements */}
               <div className="absolute top-0 left-0 w-20 h-20 border-t-4 border-l-4 border-terracotta-400/30 rounded-tl-2xl"></div>
               <div className="absolute bottom-0 right-0 w-20 h-20 border-b-4 border-r-4 border-terracotta-400/30 rounded-br-2xl"></div>
@@ -406,7 +400,7 @@ function VenuePage() {
                         href="https://www.duwamishtribe.org" 
                         target="_blank" 
                         rel="noopener noreferrer"
-                        className="text-terracotta-700 hover:text-terracotta-800 font-semibold underline decoration-2 underline-offset-2 transition-colors"
+                        className="text-rustic-700 hover:text-terracotta-800 font-semibold underline decoration-2 underline-offset-2 transition-colors"
                       >
                         duwamishtribe.org
                       </a>

@@ -88,22 +88,22 @@ function EventsPage() {
       
       <main className="pt-24 md:pt-28">
         {/* Hero Section */}
-        <section className="py-16 px-4 bg-gradient-to-b from-rustic-100 to-rustic-50">
+        <section className="py-16 px-4 bg-plum-100">
           <div className="max-w-6xl mx-auto text-center">
             <h1 
               ref={titleRef}
-              className={`text-5xl md:text-7xl font-display font-bold mb-6 text-rustic-800 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`text-5xl md:text-7xl font-display font-bold mb-6 text-rustic-300 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
             >
               Upcoming Events
             </h1>
-            <p className={`text-xl md:text-2xl text-rustic-700 font-serif mb-8 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: '0.2s' }}>
+            <p className={`text-xl md:text-2xl text-rustic-100 font-serif mb-8 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: '0.2s' }}>
               Check out our upcoming shows and follow us on Instagram for the latest updates
             </p>
             <a
               href={instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className={`inline-flex items-center gap-2 bg-gradient-to-r from-terracotta-600 to-terracotta-700 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:from-terracotta-700 hover:to-terracotta-800 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:from-terracotta-700 hover:to-terracotta-800 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
               style={{ transitionDelay: '0.4s' }}
             >
               <Instagram size={24} />
@@ -290,11 +290,11 @@ function EventsPage() {
         {/* Additional Info Section */}
         <section className="py-20 px-4 bg-white">
           <div className="max-w-4xl mx-auto">
-            <div className="bg-rustic-50/50 rounded-2xl p-8 md:p-12 border-2 border-rustic-200/50">
-              <h2 className="text-3xl md:text-4xl font-display font-bold mb-6 text-rustic-800 text-center">
+            <div className="bg-olive-50 rounded-2xl p-8 md:p-12 border-2 border-rustic-200/50">
+              <h2 className="text-3xl md:text-4xl font-display font-bold mb-6 text-rustic-100 text-center">
                 Stay Updated
               </h2>
-              <p className="text-lg md:text-xl text-rustic-700 font-serif leading-relaxed text-center mb-8">
+              <p className="text-lg md:text-xl text-rustic-100 font-serif leading-relaxed text-center mb-8">
                 For the most up-to-date event information, show times, and special announcements, 
                 follow us on Instagram. We post new events regularly and love to share behind-the-scenes 
                 moments from our shows.
@@ -304,7 +304,7 @@ function EventsPage() {
                   href={instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-gradient-to-r from-terracotta-600 to-terracotta-700 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:from-terracotta-700 hover:to-terracotta-800 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
+                  className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:from-terracotta-700 hover:to-terracotta-800 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
                 >
                   <Instagram size={24} />
                   @the_yodeling_goat

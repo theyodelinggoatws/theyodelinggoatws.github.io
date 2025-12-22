@@ -15,8 +15,8 @@ function GoatMemorial() {
           className={`text-center mb-12 transition-all duration-800 ${isHeaderVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <div className="flex justify-center mb-4">
-            <div className="bg-terracotta-100 rounded-full p-4 border-2 border-terracotta-300/50">
-              <Heart className="text-terracotta-700" size={32} />
+            <div className="bg-plum-100 rounded-full p-4 border-2 border-terracotta-300/50">
+              <Heart className="text-rustic-100" size={32} />
             </div>
           </div>
           <h2 className="text-4xl md:text-5xl font-display font-bold text-rustic-800 mb-4">
@@ -65,7 +65,7 @@ function GoatMemorial() {
           <div className="text-center mt-8">
             <Link
               to="/memorial"
-              className="inline-flex items-center gap-2 bg-terracotta-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
+              className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
             >
               Read More About Jane
               <ArrowRight size={20} />

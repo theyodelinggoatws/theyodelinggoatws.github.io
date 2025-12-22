@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { Menu, X, Music } from 'lucide-react'
-import logo from '../assets/images/venue-logo.png'
+import logo from '../assets/images/logo.png'
 
 function Navigation() {
   const [isOpen, setIsOpen] = useState(false)

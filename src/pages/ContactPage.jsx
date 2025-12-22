@@ -18,7 +18,7 @@ function ContactPage() {
   const [mapRef, isMapVisible] = useScrollAnimation({ threshold: 0.1 })
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-rustic-50">
       <Navigation />
       
       <main className="pt-24 md:pt-28">
@@ -44,26 +44,26 @@ function ContactPage() {
               {/* Location */}
               <div 
                 ref={card1Ref}
-                className={`bg-white p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
                 style={{ transitionDelay: '0.1s' }}
               >
                 <div className="flex items-center gap-4 mb-6">
-                  <div className="bg-gradient-to-br from-terracotta-100 to-terracotta-200 rounded-lg p-4 border border-terracotta-300/50">
-                    <MapPin className="text-terracotta-700" size={32} />
+                  <div className="bg-olive-10 rounded-lg p-4 border border-terracotta-300/50">
+                    <MapPin className="text-terracotta-100" size={32} />
                   </div>
-                  <h3 className="text-2xl font-display font-semibold text-rustic-800">Location</h3>
+                  <h3 className="text-2xl font-display font-semibold text-rustic-100">Location</h3>
                 </div>
-                <p className="text-rustic-700 mb-6 font-serif text-lg leading-relaxed">
+                <p className="text-rustic-100  mb-6 font-serif text-lg leading-relaxed">
                   {venueLocation}
                 </p>
-                <p className="text-rustic-600 mb-6 font-serif">
+                <p className="text-rustic-100 mb-6 font-serif">
                   We're located in a residential neighborhood. Exact address will be provided when you RSVP for an event.
                 </p>
                 <a
                   href={mapLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-terracotta-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-terracotta-700 transition-colors"
+                  className="inline-flex items-center gap-2 bg-burnt-10 text-white px-6 py-3 rounded-lg font-semibold hover:bg-terracotta-700 transition-colors"
                 >
                   Get Directions
                   <ExternalLink size={18} />
@@ -73,23 +73,23 @@ function ContactPage() {
               {/* Social Media */}
               <div 
                 ref={card2Ref}
-                className={`bg-white p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
                 style={{ transitionDelay: '0.2s' }}
               >
                 <div className="flex items-center gap-4 mb-6">
-                  <div className="bg-gradient-to-br from-terracotta-100 to-terracotta-200 rounded-lg p-4 border border-terracotta-300/50">
-                    <Instagram className="text-terracotta-700" size={32} />
+                  <div className="bg-olive-10 rounded-lg p-4 border border-terracotta-300/50">
+                    <Instagram className="text-terracotta-100" size={32} />
                   </div>
-                  <h3 className="text-2xl font-display font-semibold text-rustic-800">Follow Us</h3>
+                  <h3 className="text-2xl font-display font-semibold text-rustic-100">Follow Us</h3>
                 </div>
-                <p className="text-rustic-700 mb-6 font-serif text-lg leading-relaxed">
+                <p className="text-rustic-100 mb-6 font-serif text-lg leading-relaxed">
                   Follow us on Instagram for event announcements, behind-the-scenes content, and updates about upcoming shows.
                 </p>
                 <a
                   href={instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-3 rounded-lg font-semibold hover:from-purple-600 hover:to-pink-600 transition-all"
+                  className="inline-flex items-center gap-2 bg-burnt-10 text-white px-6 py-3 rounded-lg font-semibold hover:from-purple-600 hover:to-pink-600 transition-all"
                 >
                   <Instagram size={20} />
                   {instagram}
@@ -100,21 +100,21 @@ function ContactPage() {
               {/* Email */}
               <div 
                 ref={card3Ref}
-                className={`bg-white p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard3Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard3Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
                 style={{ transitionDelay: '0.3s' }}
               >
                 <div className="flex items-center gap-4 mb-6">
-                  <div className="bg-gradient-to-br from-terracotta-100 to-terracotta-200 rounded-lg p-4 border border-terracotta-300/50">
-                    <Mail className="text-terracotta-700" size={32} />
+                  <div className="bg-olive-10 rounded-lg p-4 border border-terracotta-300/50">
+                    <Mail className="text-terracotta-100" size={32} />
                   </div>
-                  <h3 className="text-2xl font-display font-semibold text-rustic-800">Email</h3>
+                  <h3 className="text-2xl font-display font-semibold text-rustic-100">Email</h3>
                 </div>
-                <p className="text-rustic-700 mb-6 font-serif text-lg leading-relaxed">
+                <p className="text-rustic-100 mb-6 font-serif text-lg leading-relaxed">
                   Have questions? Want to perform? Interested in hosting an event? We'd love to hear from you.
                 </p>
                 <a
                   href={`mailto:${email}`}
-                  className="inline-flex items-center gap-2 bg-terracotta-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-terracotta-700 transition-colors"
+                  className="inline-flex items-center gap-2 bg-burnt-10 text-white px-6 py-3 rounded-lg font-semibold hover:bg-terracotta-700 transition-colors"
                 >
                   <Mail size={20} />
                   Send Email
@@ -124,21 +124,21 @@ function ContactPage() {
               {/* Hours/Info */}
               <div 
                 ref={card4Ref}
-                className={`bg-white p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard4Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard4Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
                 style={{ transitionDelay: '0.4s' }}
               >
-                <div className="bg-white p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl">
+                <div className="bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl">
                   <div className="flex items-center gap-4 mb-6">
-                    <div className="bg-gradient-to-br from-terracotta-100 to-terracotta-200 rounded-lg p-4 border border-terracotta-300/50">
-                      <Clock className="text-terracotta-700" size={32} />
+                    <div className="bg-olive-10 rounded-lg p-4 border border-terracotta-300/50">
+                      <Clock className="text-terracotta-100" size={32} />
                     </div>
-                    <h3 className="text-2xl font-display font-semibold text-rustic-800">Event Times</h3>
+                    <h3 className="text-2xl font-display font-semibold text-rustic-100">Event Times</h3>
                   </div>
-                  <p className="text-rustic-700 mb-4 font-serif text-lg leading-relaxed">
+                  <p className="text-rustic-100 mb-4 font-serif text-lg leading-relaxed">
                     Shows typically start at 7:00 PM, with doors opening around 6:00 PM. 
                     We recommend arriving early to find parking and get settled.
                   </p>
-                  <p className="text-rustic-600 font-serif">
+                  <p className="text-rustic-100 font-serif">
                     Check our Instagram for specific show times and any schedule changes.
                   </p>
                 </div>
@@ -148,9 +148,9 @@ function ContactPage() {
         </section>
 
         {/* Map Section */}
-        <section className="py-20 px-4 bg-white">
+        <section className="py-20 px-4 bg-rustic-500">
           <div className="max-w-6xl mx-auto">
-            <h2 className="text-4xl md:text-5xl font-display font-bold text-center mb-12 text-rustic-800">
+            <h2 className="text-4xl md:text-5xl font-display font-bold text-center mb-12 text-rustic-100">
               Find Us
             </h2>
             <div 
@@ -171,14 +171,14 @@ function ContactPage() {
               ></iframe>
             </div>
             <div className="mt-8 text-center">
-              <p className="text-rustic-700 font-serif text-lg mb-4">
+              <p className="text-rustic-100 font-serif text-lg mb-4">
                 For privacy and security, we provide the exact address when you RSVP for an event.
               </p>
               <a
                 href={mapLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-terracotta-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-terracotta-700 transition-colors text-lg"
+                className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold hover:bg-terracotta-700 transition-colors text-lg"
               >
                 <MapPin size={24} />
                 Open in Google Maps

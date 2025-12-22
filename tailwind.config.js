@@ -50,6 +50,12 @@ export default {
         },
         burnt: {
           10: "#B7521B"
+        },
+        plum: {
+          100: "#830c4c"
+        },
+        teal: {
+          100: "#0E4A58"
         }
       },
       fontFamily: {
