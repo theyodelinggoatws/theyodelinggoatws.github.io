@@ -11,9 +11,6 @@ function Footer() {
           {/* Brand */}
           <div className="animate-fade-in-up">
             <div className="flex items-center gap-2 mb-4">
-              <div className="bg-terracotta-500/30 p-2 rounded-lg border border-terracotta-400/40">
-                <Music className="text-white" size={24} />
-              </div>
               <h3 className="text-2xl font-display font-bold text-white">The Yodeling Goat</h3>
             </div>
             <p className="text-white/90 font-serif">

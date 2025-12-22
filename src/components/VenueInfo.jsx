@@ -12,7 +12,7 @@ function VenueInfo() {
   const [card4Ref, isCard4Visible] = useScrollAnimation({ threshold: 0.1 })
 
   return (
-    <section className="py-20 px-4 bg-white relative rustic-overlay">
+    <section className="py-20 px-4 bg-rustic-300 relative ">
       <div className="max-w-4xl mx-auto">
         <h2 
           ref={sectionRef}
@@ -41,17 +41,17 @@ function VenueInfo() {
             {/* Parking */}
             <div 
               ref={card1Ref}
-              className={`flex gap-4 bg-rustic-50/50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-800 ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`flex gap-4 bg-olive-50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-800 ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
               style={{ transitionDelay: '0.3s' }}
             >
               <div className="flex-shrink-0">
-                <div className="bg-gradient-to-br from-terracotta-100 to-terracotta-200 rounded-lg p-3 border border-terracotta-300/50">
-                  <Car className="text-terracotta-700" size={24} />
+                <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-50">
+                  <Car className="text-terracotta-50" size={24} />
                 </div>
               </div>
               <div>
-                <h3 className="text-xl font-display font-semibold text-rustic-800 mb-2">Parking</h3>
-                <p className="text-rustic-700 font-serif">
+                <h3 className="text-xl font-display font-semibold text-rustic-50 mb-2">Parking</h3>
+                <p className="text-rustic-50 font-serif">
                   Street parking is available. Please be respectful of our neighbors and 
                   avoid blocking driveways. Carpooling is encouraged!
                 </p>
@@ -61,17 +61,17 @@ function VenueInfo() {
             {/* BYOB */}
             <div 
               ref={card2Ref}
-              className={`flex gap-4 bg-rustic-50/50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-800 ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`flex gap-4 bg-olive-50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-800 ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
               style={{ transitionDelay: '0.4s' }}
             >
               <div className="flex-shrink-0">
-                <div className="bg-gradient-to-br from-terracotta-100 to-terracotta-200 rounded-lg p-3 border border-terracotta-300/50">
-                  <Wine className="text-terracotta-700" size={24} />
+                <div className="bg-olive-10 to-terracotta-200 rounded-lg p-3 border border-terracotta-50">
+                  <Wine className="text-terracotta-50" size={24} />
                 </div>
               </div>
               <div>
-                <h3 className="text-xl font-display font-semibold text-rustic-800 mb-2">BYOB</h3>
-                <p className="text-rustic-700 font-serif">
+                <h3 className="text-xl font-display font-semibold text-rustic-50 mb-2">BYOB</h3>
+                <p className="text-rustic-50 font-serif">
                   Bring your own beverages! Please drink responsibly and clean up after yourself. 
                   We provide water and some snacks.
                 </p>
@@ -81,17 +81,17 @@ function VenueInfo() {
             {/* Etiquette */}
             <div 
               ref={card3Ref}
-              className={`flex gap-4 bg-rustic-50/50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-800 ${isCard3Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`flex gap-4 bg-olive-50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-800 ${isCard3Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
               style={{ transitionDelay: '0.5s' }}
             >
               <div className="flex-shrink-0">
-                <div className="bg-gradient-to-br from-terracotta-100 to-terracotta-200 rounded-lg p-3 border border-terracotta-300/50">
-                  <Users className="text-terracotta-700" size={24} />
+                <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-50">
+                  <Users className="text-terracotta-50" size={24} />
                 </div>
               </div>
               <div>
-                <h3 className="text-xl font-display font-semibold text-rustic-800 mb-2">Venue Etiquette</h3>
-                <p className="text-rustic-700 font-serif">
+                <h3 className="text-xl font-display font-semibold text-rustic-50 mb-2">Venue Etiquette</h3>
+                <p className="text-rustic-50 font-serif">
                   Please respect the performers and other attendees. Keep conversations 
                   during performances to a minimum. This is a listening room experience.
                 </p>
@@ -101,17 +101,17 @@ function VenueInfo() {
             {/* Donations */}
             <div 
               ref={card4Ref}
-              className={`flex gap-4 bg-rustic-50/50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-800 ${isCard4Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`flex gap-4 bg-olive-50 p-6 rounded-xl border border-rustic-50 hover:shadow-lg transition-all duration-800 ${isCard4Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
               style={{ transitionDelay: '0.6s' }}
             >
               <div className="flex-shrink-0">
-                <div className="bg-gradient-to-br from-terracotta-100 to-terracotta-200 rounded-lg p-3 border border-terracotta-300/50">
-                  <Music className="text-terracotta-700" size={24} />
+                <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-50">
+                  <Music className="text-terracotta-50" size={24} />
                 </div>
               </div>
               <div>
-                <h3 className="text-xl font-display font-semibold text-rustic-800 mb-2">Donations</h3>
-                <p className="text-rustic-700 font-serif">
+                <h3 className="text-xl font-display font-semibold text-rustic-50 mb-2">Donations</h3>
+                <p className="text-rustic-50 font-serif">
                   We ask for a $25 suggested donation, but no one is ever turned away for lack of funds. All money goes to musicians and musicians only, Cash or Venmo accepted at the door.
                 </p>
               </div>
@@ -120,7 +120,7 @@ function VenueInfo() {
           <div className="text-center mt-12">
             <Link
               to="/venue"
-              className="inline-flex items-center gap-2 bg-terracotta-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
+              className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
             >
               Learn More About The Venue
               <ArrowRight size={20} />

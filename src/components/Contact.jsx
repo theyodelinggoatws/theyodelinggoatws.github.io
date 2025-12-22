@@ -14,7 +14,7 @@ function Contact() {
   const [mapRef, isMapVisible] = useScrollAnimation({ threshold: 0.1 })
 
   return (
-    <section id="contact" className="py-20 px-4 bg-white relative rustic-overlay">
+    <section id="contact" className="py-20 px-4 bg-rustic-300 relative">
       <div className="max-w-6xl mx-auto">
         <h2 
           ref={titleRef}
@@ -28,22 +28,22 @@ function Contact() {
           <div className="space-y-6">
             <div 
               ref={card1Ref}
-              className={`flex gap-4 bg-rustic-50/50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-800 ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`flex gap-4 bg-olive-50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-800 ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
               style={{ transitionDelay: '0.1s' }}
             >
               <div className="flex-shrink-0">
-                <div className="bg-gradient-to-br from-terracotta-100 to-terracotta-200 rounded-lg p-3 border border-terracotta-300/50">
-                  <MapPin className="text-terracotta-700" size={24} />
+                <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-300/50">
+                  <MapPin className="text-terracotta-50" size={24} />
                 </div>
               </div>
               <div>
-                <h3 className="text-xl font-display font-semibold text-rustic-800 mb-2">Location</h3>
-                <p className="text-rustic-700 mb-3 font-serif">{venueLocation}</p>
+                <h3 className="text-xl font-display font-semibold text-rustic-50 mb-2">Location</h3>
+                <p className="text-rustic-50 mb-3 font-serif">{venueLocation}</p>
                 <a
                   href={mapLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-terracotta-700 hover:text-terracotta-800 flex items-center gap-2 font-semibold transition-colors"
+                  className="text-terracotta-50 hover:text-terracotta-200 flex items-center gap-2 font-semibold transition-colors"
                 >
                   Get Directions
                   <ExternalLink size={16} />
@@ -53,21 +53,21 @@ function Contact() {
 
             <div 
               ref={card2Ref}
-              className={`flex gap-4 bg-rustic-50/50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-800 ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`flex gap-4 bg-olive-50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-800 ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
               style={{ transitionDelay: '0.3s' }}
             >
               <div className="flex-shrink-0">
-                <div className="bg-gradient-to-br from-terracotta-100 to-terracotta-200 rounded-lg p-3 border border-terracotta-300/50">
-                  <Instagram className="text-terracotta-700" size={24} />
+                <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-300/50">
+                  <Instagram className="text-terracotta-50" size={24} />
                 </div>
               </div>
               <div>
-                <h3 className="text-xl font-display font-semibold text-rustic-800 mb-2">Instagram</h3>
+                <h3 className="text-xl font-display font-semibold text-rustic-50 mb-2">Instagram</h3>
                 <a
                   href={instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-terracotta-700 hover:text-terracotta-800 flex items-center gap-2 font-semibold transition-colors"
+                  className="text-terracotta-50 hover:text-terracotta-100 flex items-center gap-2 font-semibold transition-colors"
                 >
                   {instagram}
                   <ExternalLink size={16} />
@@ -98,7 +98,7 @@ function Contact() {
         <div className="text-center mt-12">
           <Link
             to="/contact"
-            className="inline-flex items-center gap-2 bg-terracotta-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
+            className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
           >
             Get Full Contact Information
             <ArrowRight size={20} />

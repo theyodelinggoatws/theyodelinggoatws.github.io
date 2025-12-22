@@ -17,8 +17,8 @@ function Home() {
       <VenueInfo />
       <Events />
       <Gallery />
-      <Contact />
       <GoatMemorial />
+      <Contact />
       <Footer />
     </div>
   )

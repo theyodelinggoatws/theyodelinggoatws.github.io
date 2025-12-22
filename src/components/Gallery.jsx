@@ -60,7 +60,7 @@ function Gallery() {
   }
 
   return (
-    <section className="py-20 px-4 bg-rustic-50 relative rustic-overlay">
+    <section className="py-20 px-4 bg-rustic-300 relative rustic-overlay">
       <div className="max-w-7xl mx-auto">
         <h2 
           ref={titleRef}
@@ -92,7 +92,7 @@ function Gallery() {
         <div className="text-center">
           <Link
             to="/gallery"
-            className="inline-flex items-center gap-2 bg-terracotta-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
+            className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
           >
             View Full Gallery
             <ArrowRight size={20} />

@@ -43,6 +43,14 @@ export default {
           800: '#424938',
           900: '#393e32',
         },
+        olive: {
+          5: "#E1CB6F",
+          10: "#C9B359",
+          50: '#676B15'
+        },
+        burnt: {
+          10: "#B7521B"
+        }
       },
       fontFamily: {
         serif: ['Georgia', 'serif'],

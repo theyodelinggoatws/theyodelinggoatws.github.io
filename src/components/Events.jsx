@@ -1,6 +1,6 @@
 import { Instagram, ExternalLink, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import logo from '../assets/images/venue-logo.png';
+import logo from '../assets/images/logo.png';
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
 function Events() {
@@ -9,26 +9,26 @@ function Events() {
   const [cardRef, isCardVisible] = useScrollAnimation({ threshold: 0.1 })
 
   return (
-    <section id="events" className="py-20 px-4 bg-rustic-50 relative rustic-overlay">
+    <section id="events" className="py-20 px-4 bg-olive-50 relative">
       <div className="max-w-4xl mx-auto">
 
         <h2 
           ref={titleRef}
-          className={`text-4xl md:text-5xl font-display font-bold text-center mb-12 text-rustic-800 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`text-4xl md:text-5xl font-display font-bold text-center mb-12 text-rustic-200 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           Upcoming Events
         </h2>
         <div 
           ref={cardRef}
-          className={`bg-white/90 backdrop-blur-sm rounded-2xl shadow-xl p-12 text-center border-2 border-rustic-200/50 relative overflow-hidden transition-all duration-800 ${isCardVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`bg-rustic-100 backdrop-blur-sm rounded-2xl shadow-xl p-12 text-center border-2 border-rustic-200/50 relative overflow-hidden transition-all duration-800 ${isCardVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
           style={{ transitionDelay: '0.2s' }}
         >
           {/* Decorative corner elements */}
-          <div className="absolute top-0 left-0 w-20 h-20 border-t-4 border-l-4 border-terracotta-400/30 rounded-tl-2xl"></div>
-          <div className="absolute bottom-0 right-0 w-20 h-20 border-b-4 border-r-4 border-terracotta-400/30 rounded-br-2xl"></div>
+          <div className="absolute top-0 left-0 w-20 h-20 border-t-4 border-l-4 border-olive-10 rounded-tl-2xl"></div>
+          <div className="absolute bottom-0 right-0 w-20 h-20 border-b-4 border-r-4 border-olive-10 rounded-br-2xl"></div>
           
           <div className="flex justify-center mb-6 animate-float">
-            <div className="bg-gradient-to-br from-terracotta-100 to-terracotta-200 rounded-full p-6 shadow-lg border-2 border-terracotta-300/50">
+            <div className="bg-olive-10 rounded-full p-6 shadow-lg border-2 border-terracotta-700">
               <img src={logo} alt="The Yodeling Goat Venue Logo" className="mx-auto w-32 h-32 object-contain animate-fade-in-up" />
             </div>
           </div>
@@ -43,7 +43,7 @@ function Events() {
               href={instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-gradient-to-r from-terracotta-600 to-terracotta-700 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:from-terracotta-700 hover:to-terracotta-800 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
+              className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:from-terracotta-700 hover:to-terracotta-800 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
             >
               <Instagram size={24} />
               View Events on Instagram

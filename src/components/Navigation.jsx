@@ -35,7 +35,7 @@ function Navigation() {
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
       scrolled || location.pathname !== '/' 
-        ? 'bg-white/95 backdrop-blur-sm shadow-lg' 
+        ? 'bg-rustic-200 backdrop-blur-sm shadow-lg' 
         : 'bg-transparent'
     }`}>
       <div className="max-w-7xl mx-auto px-4">
@@ -57,7 +57,7 @@ function Navigation() {
                 to={link.path}
                 className={`px-4 py-2 rounded-lg font-serif text-sm md:text-base transition-all duration-300 ${
                   isActive(link.path)
-                    ? 'bg-terracotta-600 text-white'
+                    ? 'bg-burnt-10 text-white'
                     : 'text-rustic-700 hover:bg-rustic-100 hover:text-terracotta-700'
                 }`}
               >
