@@ -18,26 +18,26 @@ function VenuePage() {
   const [card4Ref, isCard4Visible] = useScrollAnimation({ threshold: 0.1 })
 
   return (
-    <div className="min-h-screen bg-rustic-50">
+    <div className="min-h-screen bg-plum-100">
       <Navigation />
       
       <main className="pt-24 md:pt-28">
         {/* Hero Section */}
-        <section className="py-20 px-4 bg-gradient-to-b from-rustic-50 via-white to-rustic-50 relative overflow-hidden">
+        <section className="py-20 px-4 bg-plum-100 relative overflow-hidden">
           {/* Decorative colorful elements */}
-          <div className="absolute top-10 right-10 w-32 h-32 bg-gradient-to-br from-emerald-200/30 to-teal-300/30 rounded-full blur-3xl"></div>
-          <div className="absolute bottom-10 left-10 w-40 h-40 bg-gradient-to-br from-indigo-200/30 to-purple-300/30 rounded-full blur-3xl"></div>
+          {/* <div className="absolute top-10 right-10 w-32 h-32 bg-gradient-to-br from-emerald-200/30 to-teal-300/30 rounded-full blur-3xl"></div> */}
+          {/* <div className="absolute bottom-10 left-10 w-40 h-40 bg-gradient-to-br from-indigo-200/30 to-purple-300/30 rounded-full blur-3xl"></div> */}
           
           <div className="max-w-6xl mx-auto text-center relative z-10">
             <h1 
               ref={sectionRef}
-              className={`text-5xl md:text-7xl font-display font-bold mb-8 text-rustic-800 transition-all duration-800 ${isSectionVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`text-5xl md:text-7xl font-display font-bold mb-8 text-rustic-300 transition-all duration-800 ${isSectionVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
             >
               About The Venue
             </h1>
             <p 
               ref={p1Ref}
-              className={`text-xl md:text-2xl text-rustic-700 font-serif leading-relaxed mb-8 max-w-4xl mx-auto transition-all duration-800 ${isP1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`text-xl md:text-2xl text-rustic-100 font-serif leading-relaxed mb-8 max-w-4xl mx-auto transition-all duration-800 ${isP1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
               style={{ transitionDelay: '0.2s' }}
             >
               We love bringing together our community to share special nights of live music that leave you feeling warm and connected. 
@@ -45,7 +45,7 @@ function VenuePage() {
             </p>
             <p 
               ref={p2Ref}
-              className={`text-lg md:text-xl text-rustic-700 font-serif leading-relaxed max-w-4xl mx-auto transition-all duration-800 ${isP2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`text-lg md:text-xl text-rustic-100 font-serif leading-relaxed max-w-4xl mx-auto transition-all duration-800 ${isP2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
               style={{ transitionDelay: '0.4s' }}
             >
               We curate artists, create gatherings for friends, neighbors, and fellow music lovers, to experience music up close in a cozy, close-knit setting.
@@ -54,7 +54,7 @@ function VenuePage() {
         </section>
 
         {/* Seasonal Info */}
-        <section className="py-20 px-4 bg-rustic-50 relative rustic-overlay">
+        <section className="py-20 px-4 bg-rustic-100 relative rustic-overlay">
           <div className="max-w-6xl mx-auto">
             <h2 className="text-4xl md:text-5xl font-display font-bold text-center mb-16 text-rustic-800">
               Seasonal Performances
@@ -312,7 +312,7 @@ function VenuePage() {
         </section>
 
         {/* What to Expect */}
-        <section className="py-20 px-4 bg-gradient-to-b from-rustic-50 via-white to-rustic-50 relative rustic-overlay">
+        <section className="py-20 px-4 bg-rustic-100 relative rustic-overlay">
           {/* Colorful background accents */}
           <div className="absolute top-20 left-0 w-64 h-64 bg-gradient-to-br from-cyan-200/20 to-blue-300/20 rounded-full blur-3xl"></div>
           <div className="absolute bottom-20 right-0 w-72 h-72 bg-gradient-to-br from-rose-200/20 to-pink-300/20 rounded-full blur-3xl"></div>
@@ -321,7 +321,7 @@ function VenuePage() {
             <h2 className="text-4xl md:text-5xl font-display font-bold text-center mb-12 text-rustic-800">
               What to Expect
             </h2>
-            <div className="bg-white rounded-2xl p-8 md:p-12 shadow-xl border-2 border-rustic-200/50 relative overflow-hidden">
+            <div className="bg-rustic-50 rounded-2xl p-8 md:p-12 shadow-xl border-2 border-rustic-200/50 relative overflow-hidden">
               {/* Subtle colorful border accent */}
               <div className="absolute top-0 left-0 right-0 h-1 bg-plum-100"></div>
               
@@ -370,7 +370,7 @@ function VenuePage() {
         {/* Land Acknowledgement */}
         <section className="py-20 px-4 bg-olive-50">
           <div className="max-w-4xl mx-auto">
-            <div className="bg-rustic-50  rounded-2xl p-8 md:p-12 shadow-xl border-2 border-rustic-200/50 relative overflow-hidden">
+            <div className="bg-rustic-100  rounded-2xl p-8 md:p-12 shadow-xl border-2 border-rustic-200/50 relative overflow-hidden">
               {/* Decorative corner elements */}
               <div className="absolute top-0 left-0 w-20 h-20 border-t-4 border-l-4 border-terracotta-400/30 rounded-tl-2xl"></div>
               <div className="absolute bottom-0 right-0 w-20 h-20 border-b-4 border-r-4 border-terracotta-400/30 rounded-br-2xl"></div>

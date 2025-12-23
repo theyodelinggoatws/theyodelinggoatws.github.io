@@ -18,27 +18,27 @@ function ContactPage() {
   const [mapRef, isMapVisible] = useScrollAnimation({ threshold: 0.1 })
 
   return (
-    <div className="min-h-screen bg-rustic-50">
+    <div className="min-h-screen bg-plum-100">
       <Navigation />
       
       <main className="pt-24 md:pt-28">
         {/* Hero Section */}
-        <section className="py-20 px-4 bg-gradient-to-b from-rustic-50 to-white">
+        <section className="py-20 px-4 bg-plum-1000">
           <div className="max-w-6xl mx-auto text-center">
             <h1 
               ref={titleRef}
-              className={`text-5xl md:text-7xl font-display font-bold mb-8 text-rustic-800 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`text-5xl md:text-7xl font-display font-bold mb-8 text-rustic-300 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
             >
               Contact & Directions
             </h1>
-            <p className={`text-xl md:text-2xl text-rustic-700 font-serif leading-relaxed max-w-4xl mx-auto transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: '0.2s' }}>
+            <p className={`text-xl md:text-2xl text-rustic-100 font-serif leading-relaxed max-w-4xl mx-auto transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: '0.2s' }}>
               Get in touch, find us, and join our community of music lovers
             </p>
           </div>
         </section>
 
         {/* Contact Information */}
-        <section className="py-20 px-4 bg-rustic-50 relative rustic-overlay">
+        <section className="py-20 px-4 bg-rustic-200 relative rustic-overlay">
           <div className="max-w-6xl mx-auto">
             <div className="grid md:grid-cols-2 gap-8 mb-12">
               {/* Location */}

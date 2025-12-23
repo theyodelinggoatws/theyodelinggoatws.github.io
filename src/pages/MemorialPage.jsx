@@ -11,12 +11,12 @@ function MemorialPage() {
   const [quoteRef, isQuoteVisible] = useScrollAnimation({ threshold: 0.1 })
 
   return (
-    <div className="min-h-screen bg-rustic-100">
+    <div className="min-h-screen bg-plum-100">
       <Navigation />
       
       <main className="pt-24 md:pt-28">
         {/* Hero Section */}
-        <section className="py-20 px-4 bg-gradient-to-b from-rustic-50 to-rustic-100">
+        <section className="py-20 px-4 bg-rustic-100">
           <div className="max-w-6xl mx-auto text-center">
             <div 
               ref={headerRef}
@@ -38,7 +38,7 @@ function MemorialPage() {
         </section>
 
         {/* Main Content */}
-        <section className="py-20 px-4 bg-rustic-100 relative rustic-overlay">
+        <section className="py-20 px-4 bg-plum-100 relative rustic-overlay">
           <div className="max-w-6xl mx-auto">
             <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
               {/* Image */}
@@ -54,12 +54,12 @@ function MemorialPage() {
                     className="w-full h-full object-cover"
                   />
                   {/* Decorative corner elements */}
-                  <div className="absolute top-4 left-4 w-16 h-16 border-t-4 border-l-4 border-olive-10 rounded-tl-2xl"></div>
-                  <div className="absolute bottom-4 right-4 w-16 h-16 border-b-4 border-r-4 border-olive-10 rounded-br-2xl"></div>
+                  {/* <div className="absolute top-4 left-4 w-16 h-16 border-t-4 border-l-4 border-olive-10 rounded-tl-2xl"></div> */}
+                  {/* <div className="absolute bottom-4 right-4 w-16 h-16 border-b-4 border-r-4 border-olive-10 rounded-br-2xl"></div> */}
                 </div>
                 {/* Floating decorative elements */}
-                <div className="absolute -top-4 -right-4 w-8 h-8 bg-terracotta-200/50 rounded-full blur-sm animate-float"></div>
-                <div className="absolute -bottom-4 -left-4 w-6 h-6 bg-terracotta-200/50 rounded-full blur-sm animate-float" style={{ animationDelay: '1s' }}></div>
+                {/* <div className="absolute -top-4 -right-4 w-8 h-8 bg-terracotta-200/50 rounded-full blur-sm animate-float"></div> */}
+                {/* <div className="absolute -bottom-4 -left-4 w-6 h-6 bg-terracotta-200/50 rounded-full blur-sm animate-float" style={{ animationDelay: '1s' }}></div> */}
               </div>
 
               {/* Text Content */}
@@ -95,7 +95,7 @@ function MemorialPage() {
             {/* Quote Section */}
             <div 
               ref={quoteRef}
-              className={`bg-white/90 backdrop-blur-sm rounded-2xl p-12 md:p-16 shadow-xl border-2 border-rustic-200/50 text-center relative overflow-hidden transition-all duration-800 ${isQuoteVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`bg-rustic-100 backdrop-blur-sm rounded-2xl p-12 md:p-16 shadow-xl border-2 border-rustic-200/50 text-center relative overflow-hidden transition-all duration-800 ${isQuoteVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
               style={{ transitionDelay: '0.6s' }}
             >
               {/* Decorative quote marks */}
@@ -118,7 +118,7 @@ function MemorialPage() {
         </section>
 
         {/* Tribute Section */}
-        <section className="py-20 px-4 bg-white">
+        <section className="py-20 px-4 bg-rustic-100">
           <div className="max-w-4xl mx-auto">
             <div className="bg-olive-50 rounded-2xl p-8 md:p-12 border-2 border-rustic-200/50">
               <h2 className="text-3xl md:text-4xl font-display font-bold mb-6 text-rustic-200 text-center">

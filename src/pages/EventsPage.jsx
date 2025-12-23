@@ -83,7 +83,7 @@ function EventsPage() {
   }
 
   return (
-    <div className="min-h-screen bg-rustic-50">
+    <div className="min-h-screen bg-plum-100">
       <Navigation />
       
       <main className="pt-24 md:pt-28">
@@ -288,7 +288,7 @@ function EventsPage() {
         </section>
 
         {/* Additional Info Section */}
-        <section className="py-20 px-4 bg-white">
+        <section className="py-20 px-4 bg-rustic-100">
           <div className="max-w-4xl mx-auto">
             <div className="bg-olive-50 rounded-2xl p-8 md:p-12 border-2 border-rustic-200/50">
               <h2 className="text-3xl md:text-4xl font-display font-bold mb-6 text-rustic-100 text-center">
