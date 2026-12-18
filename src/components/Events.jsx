@@ -14,22 +14,22 @@ function Events() {
 
         <h2 
           ref={titleRef}
-          className={`text-4xl md:text-5xl font-display font-bold text-center mb-12 text-rustic-200 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`text-4xl md:text-5xl font-display font-bold text-center mb-12 text-rustic-200 transition-all duration-700 ease-out ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
         >
           Upcoming Events
         </h2>
         <div 
           ref={cardRef}
-          className={`bg-rustic-100 backdrop-blur-sm rounded-2xl shadow-xl p-12 text-center border-2 border-rustic-200/50 relative overflow-hidden transition-all duration-800 ${isCardVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-          style={{ transitionDelay: '0.2s' }}
+          className={`bg-rustic-100 backdrop-blur-sm rounded-2xl shadow-xl p-12 text-center border-2 border-rustic-200/50 relative overflow-hidden transition-all duration-700 ease-out ${isCardVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+          style={{ transitionDelay: '0.1s' }}
         >
           {/* Decorative corner elements */}
           <div className="absolute top-0 left-0 w-20 h-20 border-t-4 border-l-4 border-olive-10 rounded-tl-2xl"></div>
           <div className="absolute bottom-0 right-0 w-20 h-20 border-b-4 border-r-4 border-olive-10 rounded-br-2xl"></div>
           
-          <div className="flex justify-center mb-6 animate-float">
+          <div className="flex justify-center mb-6">
             <div className="bg-olive-10 rounded-full p-6 shadow-lg border-2 border-terracotta-700">
-              <img src={logo} alt="The Yodeling Goat logo" width="128" height="128" loading="lazy" className="mx-auto w-32 h-32 object-contain animate-fade-in-up" />
+              <img src={logo} alt="The Yodeling Goat logo" width="128" height="128" loading="lazy" className="mx-auto w-32 h-32 object-contain" />
             </div>
           </div>
           <h3 className="text-2xl md:text-3xl font-display font-semibold text-rustic-800 mb-4">
@@ -43,7 +43,7 @@ function Events() {
               href={instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
+              className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
             >
               <Instagram size={24} />
               View Events on Instagram
@@ -51,7 +51,7 @@ function Events() {
             </a>
             <Link
               to="/events"
-              className="inline-flex items-center gap-2 bg-transparent border-2 border-terracotta-600 text-terracotta-700 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-50 transition-all transform hover:scale-105"
+              className="inline-flex items-center gap-2 bg-transparent border-2 border-terracotta-600 text-terracotta-700 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-50 transition-all"
             >
               View All Events
               <ArrowRight size={20} />

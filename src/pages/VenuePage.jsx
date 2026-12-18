@@ -33,22 +33,22 @@ function VenuePage() {
           <div className="max-w-6xl mx-auto text-center relative z-10">
             <h1 
               ref={sectionRef}
-              className={`text-5xl md:text-7xl font-display font-bold mb-8 text-rustic-300 transition-all duration-800 ${isSectionVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`text-5xl md:text-7xl font-display font-bold mb-8 text-rustic-300 transition-all duration-700 ease-out ${isSectionVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
             >
               About The Venue
             </h1>
             <p 
               ref={p1Ref}
-              className={`text-xl md:text-2xl text-rustic-100 font-serif leading-relaxed mb-8 max-w-4xl mx-auto transition-all duration-800 ${isP1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-              style={{ transitionDelay: '0.2s' }}
+              className={`text-xl md:text-2xl text-rustic-100 font-serif leading-relaxed mb-8 max-w-4xl mx-auto transition-all duration-700 ease-out ${isP1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+              style={{ transitionDelay: '0.1s' }}
             >
               We love bringing together our community to share special nights of live music that leave you feeling warm and connected. 
               The Yodeling Goat celebrates musicians both local and touring.
             </p>
             <p 
               ref={p2Ref}
-              className={`text-lg md:text-xl text-rustic-100 font-serif leading-relaxed max-w-4xl mx-auto transition-all duration-800 ${isP2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-              style={{ transitionDelay: '0.4s' }}
+              className={`text-lg md:text-xl text-rustic-100 font-serif leading-relaxed max-w-4xl mx-auto transition-all duration-700 ease-out ${isP2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+              style={{ transitionDelay: '0.2s' }}
             >
               We curate artists, create gatherings for friends, neighbors, and fellow music lovers, to experience music up close in a cozy, close-knit setting.
             </p>
@@ -239,8 +239,8 @@ function VenuePage() {
               {/* Parking */}
               <div 
                 ref={card1Ref}
-                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-                style={{ transitionDelay: '0.1s' }}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-700 ease-out ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+                style={{ transitionDelay: '0.05s' }}
               >
                 <div className="flex items-center gap-4 mb-4">
                   <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-300/50">
@@ -258,8 +258,8 @@ function VenuePage() {
               {/* BYOB */}
               <div 
                 ref={card2Ref}
-                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-                style={{ transitionDelay: '0.2s' }}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-700 ease-out ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+                style={{ transitionDelay: '0.1s' }}
               >
                 <div className="flex items-center gap-4 mb-4">
                   <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-300/50">
@@ -277,8 +277,8 @@ function VenuePage() {
               {/* Etiquette */}
               <div 
                 ref={card3Ref}
-                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard3Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-                style={{ transitionDelay: '0.3s' }}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-700 ease-out ${isCard3Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+                style={{ transitionDelay: '0.15s' }}
               >
                 <div className="flex items-center gap-4 mb-4">
                   <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-300/50">
@@ -299,8 +299,8 @@ function VenuePage() {
               {/* Donations */}
               <div 
                 ref={card4Ref}
-                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard4Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-                style={{ transitionDelay: '0.4s' }}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-700 ease-out ${isCard4Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+                style={{ transitionDelay: '0.2s' }}
               >
                 <div className="flex items-center gap-4 mb-4">
                   <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-300/50">

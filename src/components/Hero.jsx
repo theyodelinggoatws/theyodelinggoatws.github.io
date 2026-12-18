@@ -28,8 +28,8 @@ function Hero() {
       </div>
 
       {/* Decorative elements */}
-      <div aria-hidden="true" className="absolute top-20 left-10 w-32 h-32 border-2 border-terracotta-400/20 rounded-full animate-float"></div>
-      <div aria-hidden="true" className="absolute bottom-20 right-10 w-24 h-24 border-2 border-terracotta-300/20 rounded-full animate-float" style={{ animationDelay: '1s' }}></div>
+      <div aria-hidden="true" className="absolute top-20 left-10 w-32 h-32 border-2 border-terracotta-400/20 rounded-full"></div>
+      <div aria-hidden="true" className="absolute bottom-20 right-10 w-24 h-24 border-2 border-terracotta-300/20 rounded-full"></div>
 
       {/* Content */}
       <div className="relative z-10 text-center text-white px-4">
@@ -43,7 +43,7 @@ function Hero() {
           <button
             type="button"
             onClick={scrollToEvents}
-            className="bg-transparent border-2 border-white/80 text-white px-8 py-3 rounded-lg font-semibold hover:bg-white/10 transition-all duration-300 flex items-center gap-2 backdrop-blur-sm hover:border-white transform hover:scale-105"
+            className="bg-transparent border-2 border-white/80 text-white px-8 py-3 rounded-lg font-semibold hover:bg-white/10 transition-all duration-300 flex items-center gap-2 backdrop-blur-sm hover:border-white"
           >
             <Calendar size={20} />
             See Events

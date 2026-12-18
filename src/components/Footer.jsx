@@ -8,7 +8,7 @@ function Footer() {
       <div className="max-w-6xl mx-auto">
         <div className="grid md:grid-cols-2 gap-8 mb-8">
           {/* Brand */}
-          <div className="animate-fade-in-up">
+          <div>
             <div className="flex items-center gap-2 mb-4">
               <h3 className="text-2xl font-display font-bold text-white">The Yodeling Goat</h3>
             </div>
@@ -18,7 +18,7 @@ function Footer() {
           </div>
 
           {/* Social Links */}
-          <div className="animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
+          <div>
             <h4 className="text-lg font-display font-semibold mb-4 text-white">Connect</h4>
             <ul className="space-y-3">
               <li>

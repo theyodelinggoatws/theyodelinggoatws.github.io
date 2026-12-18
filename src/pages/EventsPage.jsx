@@ -78,19 +78,19 @@ function EventsPage() {
           <div className="max-w-6xl mx-auto text-center">
             <h1 
               ref={titleRef}
-              className={`text-5xl md:text-7xl font-display font-bold mb-6 text-rustic-300 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`text-5xl md:text-7xl font-display font-bold mb-6 text-rustic-300 transition-all duration-700 ease-out ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
             >
               Upcoming Events
             </h1>
-            <p className={`text-xl md:text-2xl text-rustic-100 font-serif mb-8 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: '0.2s' }}>
+            <p className={`text-xl md:text-2xl text-rustic-100 font-serif mb-8 transition-all duration-700 ease-out ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`} style={{ transitionDelay: '0.1s' }}>
               Check out our upcoming shows and follow us on Instagram for the latest updates
             </p>
             <a
               href={instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className={`inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-              style={{ transitionDelay: '0.4s' }}
+              className={`inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all shadow-lg hover:shadow-xl border-2 border-terracotta-500/50 transition-all duration-700 ease-out ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+              style={{ transitionDelay: '0.2s' }}
             >
               <Instagram size={24} />
               Follow on Instagram
@@ -181,10 +181,10 @@ function EventsPage() {
                       key={poster.id}
                       ref={el => posterRefs.current[index] = el}
                       aria-label={`View concert poster ${poster.id} full size`}
-                      className={`block w-full text-left relative cursor-pointer group transition-all duration-800 ${visiblePosters.has(index) ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+                      className={`block w-full text-left relative cursor-pointer group transition-all duration-700 ease-out ${visiblePosters.has(index) ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
                       style={{ 
                         ...getPosterStyle(index),
-                        transitionDelay: `${index * 0.1}s`
+                        transitionDelay: `${(index % 3) * 0.08}s`
                       }}
                       onClick={() => setSelectedPoster(poster)}
                     >
@@ -294,7 +294,7 @@ function EventsPage() {
                   href={instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
+                  className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
                 >
                   <Instagram size={24} />
                   @the_yodeling_goat

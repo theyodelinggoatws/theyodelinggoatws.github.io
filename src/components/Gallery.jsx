@@ -64,7 +64,7 @@ function Gallery() {
       <div className="max-w-7xl mx-auto">
         <h2 
           ref={titleRef}
-          className={`text-4xl md:text-5xl font-display font-bold text-center mb-12 text-rustic-200 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`text-4xl md:text-5xl font-display font-bold text-center mb-12 text-rustic-200 transition-all duration-700 ease-out ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
         >
           Gallery
         </h2>
@@ -75,8 +75,8 @@ function Gallery() {
               key={index}
               ref={el => imageRefs.current[index] = el}
               aria-label={`View venue photo ${index + 1} full size`}
-              className={`block w-full relative aspect-square overflow-hidden rounded-xl cursor-pointer group shadow-lg border-2 border-rustic-200/50 hover:border-terracotta-300/50 transition-all duration-800 ${visibleImages.has(index) ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-              style={{ transitionDelay: `${index * 0.1}s` }}
+              className={`block w-full relative aspect-square overflow-hidden rounded-xl cursor-pointer group shadow-lg border-2 border-rustic-200/50 hover:border-terracotta-300/50 transition-all duration-700 ease-out ${visibleImages.has(index) ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+              style={{ transitionDelay: `${(index % 3) * 0.08}s` }}
               onClick={() => openLightbox(image)}
             >
               <img
@@ -84,7 +84,7 @@ function Gallery() {
                 alt={`Venue photo ${index + 1}`}
                 loading="lazy"
                 decoding="async"
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-rustic-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="absolute bottom-0 left-0 right-0 p-4 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
@@ -96,7 +96,7 @@ function Gallery() {
         <div className="text-center">
           <Link
             to="/gallery"
-            className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
+            className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
           >
             View Full Gallery
             <ArrowRight size={20} />

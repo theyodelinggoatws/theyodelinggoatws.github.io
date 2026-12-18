@@ -29,11 +29,11 @@ function ContactPage() {
           <div className="max-w-6xl mx-auto text-center">
             <h1 
               ref={titleRef}
-              className={`text-5xl md:text-7xl font-display font-bold mb-8 text-rustic-300 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`text-5xl md:text-7xl font-display font-bold mb-8 text-rustic-300 transition-all duration-700 ease-out ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
             >
               Contact & Directions
             </h1>
-            <p className={`text-xl md:text-2xl text-rustic-100 font-serif leading-relaxed max-w-4xl mx-auto transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: '0.2s' }}>
+            <p className={`text-xl md:text-2xl text-rustic-100 font-serif leading-relaxed max-w-4xl mx-auto transition-all duration-700 ease-out ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`} style={{ transitionDelay: '0.1s' }}>
               Get in touch, find us, and join our community of music lovers
             </p>
           </div>
@@ -46,8 +46,8 @@ function ContactPage() {
               {/* Location */}
               <div 
                 ref={card1Ref}
-                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-                style={{ transitionDelay: '0.1s' }}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-700 ease-out ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+                style={{ transitionDelay: '0.05s' }}
               >
                 <div className="flex items-center gap-4 mb-6">
                   <div className="bg-olive-10 rounded-lg p-4 border border-terracotta-300/50">
@@ -75,8 +75,8 @@ function ContactPage() {
               {/* Social Media */}
               <div 
                 ref={card2Ref}
-                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-                style={{ transitionDelay: '0.2s' }}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-700 ease-out ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+                style={{ transitionDelay: '0.1s' }}
               >
                 <div className="flex items-center gap-4 mb-6">
                   <div className="bg-olive-10 rounded-lg p-4 border border-terracotta-300/50">
@@ -102,8 +102,8 @@ function ContactPage() {
               {/* Email */}
               <div 
                 ref={card3Ref}
-                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard3Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-                style={{ transitionDelay: '0.3s' }}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-700 ease-out ${isCard3Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+                style={{ transitionDelay: '0.15s' }}
               >
                 <div className="flex items-center gap-4 mb-6">
                   <div className="bg-olive-10 rounded-lg p-4 border border-terracotta-300/50">
@@ -126,8 +126,8 @@ function ContactPage() {
               {/* Hours/Info */}
               <div 
                 ref={card4Ref}
-                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard4Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-                style={{ transitionDelay: '0.4s' }}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-700 ease-out ${isCard4Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+                style={{ transitionDelay: '0.2s' }}
               >
                 <div className="flex items-center gap-4 mb-6">
                   <div className="bg-olive-10 rounded-lg p-4 border border-terracotta-300/50">
@@ -155,8 +155,8 @@ function ContactPage() {
             </h2>
             <div 
               ref={mapRef}
-              className={`rounded-2xl overflow-hidden shadow-2xl border-4 border-rustic-200/50 transition-all duration-800 ${isMapVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-              style={{ transitionDelay: '0.4s' }}
+              className={`rounded-2xl overflow-hidden shadow-2xl border-4 border-rustic-200/50 transition-all duration-700 ease-out ${isMapVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+              style={{ transitionDelay: '0.2s' }}
             >
               <iframe
                 width="100%"

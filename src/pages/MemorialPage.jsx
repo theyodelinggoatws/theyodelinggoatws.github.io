@@ -22,10 +22,10 @@ function MemorialPage() {
           <div className="max-w-6xl mx-auto text-center">
             <div 
               ref={headerRef}
-              className={`transition-all duration-800 ${isHeaderVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`transition-all duration-700 ease-out ${isHeaderVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
             >
               <div className="flex justify-center mb-6">
-                <div className="bg-plum-100 rounded-full p-6 border-2 border-terracotta-300/50 animate-gentle-pulse">
+                <div className="bg-plum-100 rounded-full p-6 border-2 border-terracotta-300/50">
                   <Heart className="text-rustic-100" size={48} />
                 </div>
               </div>
@@ -46,8 +46,8 @@ function MemorialPage() {
               {/* Image */}
               <div 
                 ref={imageRef}
-                className={`relative transition-all duration-800 ${isImageVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-                style={{ transitionDelay: '0.2s' }}
+                className={`relative transition-all duration-700 ease-out ${isImageVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+                style={{ transitionDelay: '0.1s' }}
               >
                 <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl border-4 border-rustic-200/50 relative">
                   <img 
@@ -60,15 +60,15 @@ function MemorialPage() {
                   {/* <div className="absolute bottom-4 right-4 w-16 h-16 border-b-4 border-r-4 border-olive-10 rounded-br-2xl"></div> */}
                 </div>
                 {/* Floating decorative elements */}
-                {/* <div className="absolute -top-4 -right-4 w-8 h-8 bg-terracotta-200/50 rounded-full blur-sm animate-float"></div> */}
-                {/* <div className="absolute -bottom-4 -left-4 w-6 h-6 bg-terracotta-200/50 rounded-full blur-sm animate-float" style={{ animationDelay: '1s' }}></div> */}
+                {/* <div className="absolute -top-4 -right-4 w-8 h-8 bg-terracotta-200/50 rounded-full blur-sm"></div> */}
+                {/* <div className="absolute -bottom-4 -left-4 w-6 h-6 bg-terracotta-200/50 rounded-full blur-sm" style={{ animationDelay: '1s' }}></div> */}
               </div>
 
               {/* Text Content */}
               <div 
                 ref={textRef}
-                className={`space-y-6 transition-all duration-800 ${isTextVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-                style={{ transitionDelay: '0.4s' }}
+                className={`space-y-6 transition-all duration-700 ease-out ${isTextVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+                style={{ transitionDelay: '0.2s' }}
               >
                 <div className="bg-olive-10 backdrop-blur-sm rounded-2xl p-8 md:p-12 shadow-xl border-2 border-rustic-200/50">
                   <h2 className="text-3xl md:text-4xl font-display font-bold mb-6 text-rustic-800">
@@ -97,8 +97,8 @@ function MemorialPage() {
             {/* Quote Section */}
             <div 
               ref={quoteRef}
-              className={`bg-rustic-100 backdrop-blur-sm rounded-2xl p-12 md:p-16 shadow-xl border-2 border-rustic-200/50 text-center relative overflow-hidden transition-all duration-800 ${isQuoteVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-              style={{ transitionDelay: '0.6s' }}
+              className={`bg-rustic-100 backdrop-blur-sm rounded-2xl p-12 md:p-16 shadow-xl border-2 border-rustic-200/50 text-center relative overflow-hidden transition-all duration-700 ease-out ${isQuoteVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+              style={{ transitionDelay: '0.3s' }}
             >
               {/* Decorative quote marks */}
               <div className="absolute top-8 left-8 text-plum-100 text-8xl font-serif">"</div>
