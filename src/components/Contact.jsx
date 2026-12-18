@@ -1,4 +1,4 @@
-import { MapPin, Mail, Instagram, ExternalLink, ArrowRight } from 'lucide-react'
+import { MapPin, Instagram, ExternalLink, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
@@ -86,12 +86,11 @@ function Contact() {
               width="100%"
               height="100%"
               style={{ minHeight: '400px' }}
-              frameBorder="0"
-              scrolling="no"
-              marginHeight="0"
-              marginWidth="0"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              className="block border-0"
               src={`https://maps.google.com/maps?q=${encodeURIComponent(venueLocation)}&output=embed`}
-              title="Venue Location"
+              title="Map of Seattle, Washington"
             ></iframe>
           </div>
         </div>

@@ -29,7 +29,7 @@ function Events() {
           
           <div className="flex justify-center mb-6 animate-float">
             <div className="bg-olive-10 rounded-full p-6 shadow-lg border-2 border-terracotta-700">
-              <img src={logo} alt="The Yodeling Goat Venue Logo" className="mx-auto w-32 h-32 object-contain animate-fade-in-up" />
+              <img src={logo} alt="The Yodeling Goat logo" width="128" height="128" loading="lazy" className="mx-auto w-32 h-32 object-contain animate-fade-in-up" />
             </div>
           </div>
           <h3 className="text-2xl md:text-3xl font-display font-semibold text-rustic-800 mb-4">
@@ -43,7 +43,7 @@ function Events() {
               href={instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:from-terracotta-700 hover:to-terracotta-800 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
+              className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
             >
               <Instagram size={24} />
               View Events on Instagram

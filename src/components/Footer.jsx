@@ -1,7 +1,6 @@
-import { Instagram, Mail, Music } from 'lucide-react'
+import { Instagram } from 'lucide-react'
 
 function Footer() {
-  // Replace with actual links
   const instagramUrl = 'https://instagram.com/the_yodeling_goat'
 
   return (

@@ -1,13 +1,10 @@
-import { Calendar, MapPin } from 'lucide-react'
+import { Calendar } from 'lucide-react'
 import heroVideo from '../assets/videos/hero-video.mp4'
+import heroPoster from '../assets/images/hero-poster.webp'
 
 function Hero() {
   const scrollToEvents = () => {
     document.getElementById('events')?.scrollIntoView({ behavior: 'smooth' })
-  }
-
-  const scrollToContact = () => {
-    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })
   }
 
   return (
@@ -19,6 +16,9 @@ function Hero() {
           loop
           muted
           playsInline
+          preload="auto"
+          poster={heroPoster}
+          aria-hidden="true"
           className="absolute inset-0 w-full h-full object-cover"
         >
           <source src={heroVideo} type="video/mp4" />
@@ -28,8 +28,8 @@ function Hero() {
       </div>
 
       {/* Decorative elements */}
-      <div className="absolute top-20 left-10 w-32 h-32 border-2 border-terracotta-400/20 rounded-full animate-float"></div>
-      <div className="absolute bottom-20 right-10 w-24 h-24 border-2 border-terracotta-300/20 rounded-full animate-float" style={{ animationDelay: '1s' }}></div>
+      <div aria-hidden="true" className="absolute top-20 left-10 w-32 h-32 border-2 border-terracotta-400/20 rounded-full animate-float"></div>
+      <div aria-hidden="true" className="absolute bottom-20 right-10 w-24 h-24 border-2 border-terracotta-300/20 rounded-full animate-float" style={{ animationDelay: '1s' }}></div>
 
       {/* Content */}
       <div className="relative z-10 text-center text-white px-4">
@@ -41,6 +41,7 @@ function Hero() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in-up opacity-0" style={{ animationDelay: '0.4s', animationFillMode: 'forwards' }}>
           <button
+            type="button"
             onClick={scrollToEvents}
             className="bg-transparent border-2 border-white/80 text-white px-8 py-3 rounded-lg font-semibold hover:bg-white/10 transition-all duration-300 flex items-center gap-2 backdrop-blur-sm hover:border-white transform hover:scale-105"
           >

@@ -22,7 +22,7 @@ A modern, single-page React website for a small backyard music venue. The site l
 
 ### Prerequisites
 
-- Node.js 18+ and npm
+- Node.js 22+ and npm
 
 ### Local Development
 
@@ -86,6 +86,14 @@ Edit the following files to customize venue details:
 
 - **Footer**: `src/components/Footer.jsx`
   - Update social links and email
+
+### Adding Photos and Posters
+
+Save new photos as `.webp` (or `.jpg`) around 1600px on the longest side before adding them to `src/assets/images/`. Phone photos and PNG exports are often 2–5 MB each, which makes the site slow on mobile. With ImageMagick installed:
+
+```bash
+magick input.png -resize '1600x1600>' -quality 80 output.webp
+```
 
 ### Styling
 

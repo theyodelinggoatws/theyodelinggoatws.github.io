@@ -62,6 +62,9 @@ export default {
         serif: ['Georgia', 'serif'],
         display: ['"Playfair Display"', 'Georgia', 'serif'],
       },
+      transitionDuration: {
+        800: '800ms',
+      },
       animation: {
         'fade-in': 'fadeIn 0.8s ease-in',
         'fade-in-up': 'fadeInUp 0.8s ease-out',

@@ -1,14 +1,16 @@
-import { Music, Car, Wine, Users, Home, TreePine, Snowflake } from 'lucide-react'
+import { Music, Car, Wine, Users, TreePine, Snowflake } from 'lucide-react'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 import Navigation from '../components/Navigation'
 import Footer from '../components/Footer'
+import { usePageTitle } from '../hooks/usePageTitle'
 // Import venue images - add your outdoor/indoor venue photos here
-import outdoorVenue1 from '../assets/images/gallery5.jpg'
-import outdoorVenue2 from '../assets/images/gallery4.jpg'
-import indoorVenue1 from '../assets/images/gallery1.jpg'
-import indoorVenue2 from '../assets/images/gallery8.jpg'
+import outdoorVenue1 from '../assets/images/gallery5.webp'
+import outdoorVenue2 from '../assets/images/gallery4.webp'
+import indoorVenue1 from '../assets/images/gallery1.webp'
+import indoorVenue2 from '../assets/images/gallery8.webp'
 
 function VenuePage() {
+  usePageTitle('About')
   const [sectionRef, isSectionVisible] = useScrollAnimation({ threshold: 0.1 })
   const [p1Ref, isP1Visible] = useScrollAnimation({ threshold: 0.1 })
   const [p2Ref, isP2Visible] = useScrollAnimation({ threshold: 0.1 })
@@ -109,6 +111,8 @@ function VenuePage() {
                         <img 
                           src={outdoorVenue1} 
                           alt="Outdoor venue setting" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-full object-cover"
                         />
                       </div>
@@ -128,6 +132,8 @@ function VenuePage() {
                         <img 
                           src={outdoorVenue2} 
                           alt="Outdoor concert atmosphere" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-full object-cover"
                         />
                       </div>
@@ -186,6 +192,8 @@ function VenuePage() {
                         <img 
                           src={indoorVenue1} 
                           alt="Indoor venue setting" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-full object-cover"
                         />
                       </div>
@@ -205,6 +213,8 @@ function VenuePage() {
                         <img 
                           src={indoorVenue2} 
                           alt="Indoor concert atmosphere" 
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-full object-cover"
                         />
                       </div>

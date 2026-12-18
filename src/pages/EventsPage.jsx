@@ -1,24 +1,27 @@
 import { useState, useRef, useEffect } from 'react'
-import { Instagram, ExternalLink, X } from 'lucide-react'
+import { Instagram, ExternalLink } from 'lucide-react'
+import Lightbox from '../components/Lightbox'
+import { usePageTitle } from '../hooks/usePageTitle'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 import Navigation from '../components/Navigation'
 import Footer from '../components/Footer'
 
 // Import poster images 
-import poster1 from '../assets/images/posters/poster1.png'
-import poster2 from '../assets/images/posters/poster2.png'
-import poster3 from '../assets/images/posters/poster3.png'
-import poster4 from '../assets/images/posters/poster4.png'
-import poster5 from '../assets/images/posters/poster5.png'
-import poster6 from '../assets/images/posters/poster6.png'
-import poster7 from '../assets/images/posters/poster7.png'
-import poster8 from '../assets/images/posters/poster8.png'
-import poster9 from '../assets/images/posters/poster9.png'
-import poster10 from '../assets/images/posters/poster10.png'
-import poster11 from '../assets/images/posters/poster11.png'
-import poster12 from '../assets/images/posters/poster12.png'
+import poster1 from '../assets/images/posters/poster1.webp'
+import poster2 from '../assets/images/posters/poster2.webp'
+import poster3 from '../assets/images/posters/poster3.webp'
+import poster4 from '../assets/images/posters/poster4.webp'
+import poster5 from '../assets/images/posters/poster5.webp'
+import poster6 from '../assets/images/posters/poster6.webp'
+import poster7 from '../assets/images/posters/poster7.webp'
+import poster8 from '../assets/images/posters/poster8.webp'
+import poster9 from '../assets/images/posters/poster9.webp'
+import poster10 from '../assets/images/posters/poster10.webp'
+import poster11 from '../assets/images/posters/poster11.webp'
+import poster12 from '../assets/images/posters/poster12.webp'
 
 function EventsPage() {
+  usePageTitle('Events')
   const instagramUrl = 'https://instagram.com/the_yodeling_goat'
   const [selectedPoster, setSelectedPoster] = useState(null)
   const [titleRef, isTitleVisible] = useScrollAnimation({ threshold: 0.1 })
@@ -64,6 +67,8 @@ function EventsPage() {
     }
   }, [])
 
+  const closePoster = () => setSelectedPoster(null)
+
   // Random rotation and position for poster wall effect
   const getPosterStyle = (index) => {
     const rotations = [-3, 2, -2, 3, -1.5, 2.5, -2.5, 1.5]
@@ -103,7 +108,7 @@ function EventsPage() {
               href={instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className={`inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:from-terracotta-700 hover:to-terracotta-800 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
               style={{ transitionDelay: '0.4s' }}
             >
               <Instagram size={24} />
@@ -190,10 +195,12 @@ function EventsPage() {
                 {posters.map((poster, index) => {
                   const attachmentType = getAttachmentType(index)
                   return (
-                    <div
+                    <button
+                      type="button"
                       key={poster.id}
                       ref={el => posterRefs.current[index] = el}
-                      className={`relative cursor-pointer group transition-all duration-800 ${visiblePosters.has(index) ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+                      aria-label={`View concert poster ${poster.id} full size`}
+                      className={`block w-full text-left relative cursor-pointer group transition-all duration-800 ${visiblePosters.has(index) ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
                       style={{ 
                         ...getPosterStyle(index),
                         transitionDelay: `${index * 0.1}s`
@@ -276,10 +283,12 @@ function EventsPage() {
                         <img
                           src={poster.image}
                           alt={`Concert poster ${poster.id}`}
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-auto object-cover"
                         />
                       </div>
-                    </div>
+                    </button>
                   )
                 })}
               </div>
@@ -304,7 +313,7 @@ function EventsPage() {
                   href={instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:from-terracotta-700 hover:to-terracotta-800 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
+                  className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
                 >
                   <Instagram size={24} />
                   @the_yodeling_goat
@@ -316,27 +325,12 @@ function EventsPage() {
         </section>
       </main>
 
-      {/* Poster Modal */}
-      {selectedPoster && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/90 p-4 animate-fade-in"
-          onClick={() => setSelectedPoster(null)}
-        >
-          <button
-            onClick={() => setSelectedPoster(null)}
-            className="absolute top-4 right-4 text-white hover:text-gray-300 transition-colors z-10"
-          >
-            <X size={32} />
-          </button>
-          <div className="max-w-4xl w-full" onClick={(e) => e.stopPropagation()}>
-            <img
-              src={selectedPoster.image}
-              alt={`Concert poster ${selectedPoster.id}`}
-              className="w-full h-auto rounded-lg shadow-2xl"
-            />
-          </div>
-        </div>
-      )}
+      <Lightbox
+        src={selectedPoster?.image}
+        alt={selectedPoster ? `Concert poster ${selectedPoster.id}` : ''}
+        onClose={closePoster}
+        maxWidthClass="max-w-4xl"
+      />
 
       <Footer />
     </div>

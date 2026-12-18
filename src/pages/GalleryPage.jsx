@@ -1,17 +1,20 @@
 import { useState, useRef, useEffect } from 'react'
-import { X, Grid3x3, Maximize2 } from 'lucide-react'
+import { Grid3x3, Maximize2 } from 'lucide-react'
+import Lightbox from '../components/Lightbox'
+import { usePageTitle } from '../hooks/usePageTitle'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 import Navigation from '../components/Navigation'
 import Footer from '../components/Footer'
-import img1 from '../assets/images/gallery1.jpg'
-import img2 from '../assets/images/gallery2.jpg'
-import img3 from '../assets/images/gallery3.jpg'
-import img4 from '../assets/images/gallery4.jpg'
-import img5 from '../assets/images/gallery5.jpg'
-import img6 from '../assets/images/gallery6.jpg'
-import img7 from '../assets/images/gallery7.jpg'
+import img1 from '../assets/images/gallery1.webp'
+import img2 from '../assets/images/gallery2.webp'
+import img3 from '../assets/images/gallery3.webp'
+import img4 from '../assets/images/gallery4.webp'
+import img5 from '../assets/images/gallery5.webp'
+import img6 from '../assets/images/gallery6.webp'
+import img7 from '../assets/images/gallery7.webp'
 
 function GalleryPage() {
+  usePageTitle('Gallery')
   const [selectedImage, setSelectedImage] = useState(null)
   const [viewMode, setViewMode] = useState('wide') // 'wide' for 1 column, 'grid' for 3 columns
   const [titleRef, isTitleVisible] = useScrollAnimation({ threshold: 0.1 })
@@ -144,6 +147,8 @@ function GalleryPage() {
             <div className="sticky top-20 z-40 flex justify-end mb-6 md:hidden">
               <div className="flex items-center gap-2 bg-white/95 backdrop-blur-sm rounded-lg p-2 shadow-lg border-2 border-rustic-200/50">
                 <button
+                  type="button"
+                  aria-pressed={viewMode === 'wide'}
                   onClick={() => setViewMode('wide')}
                   className={`p-2 rounded transition-all ${
                     viewMode === 'wide'
@@ -155,6 +160,8 @@ function GalleryPage() {
                   <Maximize2 size={20} />
                 </button>
                 <button
+                  type="button"
+                  aria-pressed={viewMode === 'grid'}
                   onClick={() => setViewMode('grid')}
                   className={`p-2 rounded transition-all ${
                     viewMode === 'grid'
@@ -174,23 +181,27 @@ function GalleryPage() {
                 : 'grid-cols-3'
             } sm:grid-cols-2 lg:grid-cols-3`}>
               {images.map((image, index) => (
-                <div
+                <button
+                  type="button"
                   key={`${viewMode}-${index}`}
                   ref={el => imageRefs.current[index] = el}
-                  className={`relative aspect-square overflow-hidden rounded-xl cursor-pointer group shadow-lg border-2 border-rustic-200/50 hover:border-terracotta-300/50 transition-all duration-800 ${visibleImages.has(index) ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+                  aria-label={`View gallery photo ${index + 1} full size`}
+                  className={`block w-full relative aspect-square overflow-hidden rounded-xl cursor-pointer group shadow-lg border-2 border-rustic-200/50 hover:border-terracotta-300/50 transition-all duration-800 ${visibleImages.has(index) ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
                   style={{ transitionDelay: `${index * 0.1}s` }}
                   onClick={() => openLightbox(image)}
                 >
                   <img
                     src={image}
-                    alt={`Gallery image ${index + 1}`}
+                    alt={`Gallery photo ${index + 1}`}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-rustic-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                   <div className="absolute bottom-0 left-0 right-0 p-6 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
                     <p className="text-white/80 font-serif text-sm">Click to view full size</p>
                   </div>
-                </div>
+                </button>
               ))}
             </div>
           </div>
@@ -212,27 +223,7 @@ function GalleryPage() {
         </section>
       </main>
 
-      {/* Lightbox */}
-      {selectedImage && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/90 p-4 animate-fade-in"
-          onClick={closeLightbox}
-        >
-          <button
-            onClick={closeLightbox}
-            className="absolute top-4 right-4 text-white hover:text-gray-300 transition-colors z-10"
-          >
-            <X size={32} />
-          </button>
-          <div className="max-w-6xl w-full" onClick={(e) => e.stopPropagation()}>
-            <img
-              src={selectedImage}
-              alt="Gallery image"
-              className="w-full h-auto rounded-lg shadow-2xl"
-            />
-          </div>
-        </div>
-      )}
+      <Lightbox src={selectedImage} alt="Gallery photo, full size" onClose={closeLightbox} />
 
       <Footer />
     </div>

@@ -1,10 +1,12 @@
-import { Heart, Music, Sparkles } from 'lucide-react'
-import goatImage from '../assets/images/goat-image.jpg'
+import { Heart, Sparkles } from 'lucide-react'
+import goatImage from '../assets/images/goat-image.webp'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 import Navigation from '../components/Navigation'
 import Footer from '../components/Footer'
+import { usePageTitle } from '../hooks/usePageTitle'
 
 function MemorialPage() {
+  usePageTitle('In Memory of Jane')
   const [headerRef, isHeaderVisible] = useScrollAnimation({ threshold: 0.1 })
   const [imageRef, isImageVisible] = useScrollAnimation({ threshold: 0.1 })
   const [textRef, isTextVisible] = useScrollAnimation({ threshold: 0.1 })

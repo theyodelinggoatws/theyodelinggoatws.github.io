@@ -1,6 +1,6 @@
 import { Heart, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import goatImage from '../assets/images/goat-image.jpg'
+import goatImage from '../assets/images/goat-image.webp'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
 function GoatMemorial() {
@@ -40,10 +40,11 @@ function GoatMemorial() {
             {/* Image placeholder */}
             <div className="relative">
               <div className="aspect-square rounded-xl overflow-hidden shadow-lg border-2 border-rustic-200/50">
-                {/* TODO: Replace this div with your image */}
                 <img 
                   src={goatImage} 
-                  alt="The Yodeling Goat" 
+                  alt="Jane the goat" 
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                 />
               </div>

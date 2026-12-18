@@ -1,13 +1,14 @@
 import { useState, useRef, useEffect } from 'react'
-import { X, ArrowRight } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
+import Lightbox from './Lightbox'
 import { Link } from 'react-router-dom'
-import img1 from '../assets/images/gallery1.jpg'
-import img2 from '../assets/images/gallery2.jpg'
-import img3 from '../assets/images/gallery3.jpg'
-import img4 from '../assets/images/gallery4.jpg'
-import img5 from '../assets/images/gallery5.jpg'
-import img6 from '../assets/images/gallery6.jpg'
-import img7 from '../assets/images/gallery7.jpg'
+import img1 from '../assets/images/gallery1.webp'
+import img2 from '../assets/images/gallery2.webp'
+import img3 from '../assets/images/gallery3.webp'
+import img4 from '../assets/images/gallery4.webp'
+import img5 from '../assets/images/gallery5.webp'
+import img6 from '../assets/images/gallery6.webp'
+import img7 from '../assets/images/gallery7.webp'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
 function Gallery() {
@@ -15,7 +16,6 @@ function Gallery() {
   const [titleRef, isTitleVisible] = useScrollAnimation({ threshold: 0.1 })
   const imageRefs = useRef([])
 
-  // Placeholder images - replace with actual venue photos
   const images = [
     img7,
     img1,
@@ -70,23 +70,27 @@ function Gallery() {
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
           {images.slice(0, 6).map((image, index) => (
-            <div
+            <button
+              type="button"
               key={index}
               ref={el => imageRefs.current[index] = el}
-              className={`relative aspect-square overflow-hidden rounded-xl cursor-pointer group shadow-lg border-2 border-rustic-200/50 hover:border-terracotta-300/50 transition-all duration-800 ${visibleImages.has(index) ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              aria-label={`View venue photo ${index + 1} full size`}
+              className={`block w-full relative aspect-square overflow-hidden rounded-xl cursor-pointer group shadow-lg border-2 border-rustic-200/50 hover:border-terracotta-300/50 transition-all duration-800 ${visibleImages.has(index) ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
               style={{ transitionDelay: `${index * 0.1}s` }}
               onClick={() => openLightbox(image)}
             >
               <img
                 src={image}
                 alt={`Venue photo ${index + 1}`}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-rustic-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="absolute bottom-0 left-0 right-0 p-4 transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
                 <div className="text-white text-sm font-serif">View Full Size</div>
               </div>
-            </div>
+            </button>
           ))}
         </div>
         <div className="text-center">
@@ -100,26 +104,7 @@ function Gallery() {
         </div>
       </div>
 
-      {/* Lightbox */}
-      {selectedImage && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/90 p-4 animate-fade-in"
-          onClick={closeLightbox}
-        >
-          <button
-            onClick={closeLightbox}
-            className="absolute top-4 right-4 text-white hover:text-gray-300 transition-colors z-10"
-          >
-            <X size={32} />
-          </button>
-          <img
-            src={selectedImage}
-            alt="Gallery"
-            className="max-w-full max-h-full object-contain"
-            onClick={(e) => e.stopPropagation()}
-          />
-        </div>
-      )}
+      <Lightbox src={selectedImage} alt="Venue photo, full size" onClose={closeLightbox} />
     </section>
   )
 }
