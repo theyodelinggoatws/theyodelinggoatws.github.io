@@ -16,7 +16,7 @@ function VenueInfo() {
       <div className="max-w-4xl mx-auto">
         <h2 
           ref={sectionRef}
-          className={`text-4xl md:text-5xl font-display font-bold text-center mb-12 text-rustic-800 transition-all duration-800 ${isSectionVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`text-4xl md:text-5xl font-display font-bold text-center mb-12 text-rustic-800 transition-all duration-700 ease-out ${isSectionVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
         >
           About The Venue
         </h2>
@@ -24,16 +24,16 @@ function VenueInfo() {
         <div className="prose prose-lg max-w-none">
           <p 
             ref={p1Ref}
-            className={`text-rustic-700 text-lg md:text-xl mb-10 font-serif leading-relaxed text-center transition-all duration-800 ${isP1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-            style={{ transitionDelay: '0.1s' }}
+            className={`text-rustic-700 text-lg md:text-xl mb-10 font-serif leading-relaxed text-center transition-all duration-700 ease-out ${isP1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+            style={{ transitionDelay: '0.05s' }}
           >
             We love bringing together our community to share special nights of live music that leave you feeling warm and connected. The Yodeling Goat celebrates musicians both local and touring. 
             We curate artists, create gatherings for friends, neighbors, and fellow music lovers, to experience music up close in a cozy, close-knit setting.
           </p>
           <p 
             ref={p2Ref}
-            className={`text-rustic-700 text-lg md:text-xl mb-10 font-serif leading-relaxed text-center transition-all duration-800 ${isP2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-            style={{ transitionDelay: '0.2s' }}
+            className={`text-rustic-700 text-lg md:text-xl mb-10 font-serif leading-relaxed text-center transition-all duration-700 ease-out ${isP2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+            style={{ transitionDelay: '0.1s' }}
           >
             In the summers, we host in our beautiful backyard beneath the poplar trees, and in the cooler months, we move indoors for smaller, more intimate performances.
           </p>
@@ -41,8 +41,8 @@ function VenueInfo() {
             {/* Parking */}
             <div 
               ref={card1Ref}
-              className={`flex gap-4 bg-olive-50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-800 ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-              style={{ transitionDelay: '0.3s' }}
+              className={`flex gap-4 bg-olive-50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-700 ease-out ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+              style={{ transitionDelay: '0.15s' }}
             >
               <div className="flex-shrink-0">
                 <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-50">
@@ -61,8 +61,8 @@ function VenueInfo() {
             {/* BYOB */}
             <div 
               ref={card2Ref}
-              className={`flex gap-4 bg-olive-50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-800 ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-              style={{ transitionDelay: '0.4s' }}
+              className={`flex gap-4 bg-olive-50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-700 ease-out ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+              style={{ transitionDelay: '0.2s' }}
             >
               <div className="flex-shrink-0">
                 <div className="bg-olive-10 to-terracotta-200 rounded-lg p-3 border border-terracotta-50">
@@ -81,8 +81,8 @@ function VenueInfo() {
             {/* Etiquette */}
             <div 
               ref={card3Ref}
-              className={`flex gap-4 bg-olive-50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-800 ${isCard3Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-              style={{ transitionDelay: '0.5s' }}
+              className={`flex gap-4 bg-olive-50 p-6 rounded-xl border border-rustic-200/50 hover:shadow-lg transition-all duration-700 ease-out ${isCard3Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+              style={{ transitionDelay: '0.25s' }}
             >
               <div className="flex-shrink-0">
                 <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-50">
@@ -101,8 +101,8 @@ function VenueInfo() {
             {/* Donations */}
             <div 
               ref={card4Ref}
-              className={`flex gap-4 bg-olive-50 p-6 rounded-xl border border-rustic-50 hover:shadow-lg transition-all duration-800 ${isCard4Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-              style={{ transitionDelay: '0.6s' }}
+              className={`flex gap-4 bg-olive-50 p-6 rounded-xl border border-rustic-50 hover:shadow-lg transition-all duration-700 ease-out ${isCard4Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+              style={{ transitionDelay: '0.3s' }}
             >
               <div className="flex-shrink-0">
                 <div className="bg-olive-10 rounded-lg p-3 border border-terracotta-50">
@@ -120,7 +120,7 @@ function VenueInfo() {
           <div className="text-center mt-12">
             <Link
               to="/venue"
-              className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
+              className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
             >
               Learn More About The Venue
               <ArrowRight size={20} />

@@ -1,9 +1,11 @@
-import { MapPin, Mail, Instagram, ExternalLink, Clock, Phone } from 'lucide-react'
+import { MapPin, Mail, Instagram, ExternalLink, Clock } from 'lucide-react'
+import { usePageTitle } from '../hooks/usePageTitle'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 import Navigation from '../components/Navigation'
 import Footer from '../components/Footer'
 
 function ContactPage() {
+  usePageTitle('Contact')
   const venueLocation = 'Seattle, Washington'
   const instagram = '@the_yodeling_goat'
   const instagramUrl = 'https://instagram.com/the_yodeling_goat'
@@ -23,15 +25,15 @@ function ContactPage() {
       
       <main className="pt-24 md:pt-28">
         {/* Hero Section */}
-        <section className="py-20 px-4 bg-plum-1000">
+        <section className="py-20 px-4 bg-plum-100">
           <div className="max-w-6xl mx-auto text-center">
             <h1 
               ref={titleRef}
-              className={`text-5xl md:text-7xl font-display font-bold mb-8 text-rustic-300 transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+              className={`text-5xl md:text-7xl font-display font-bold mb-8 text-rustic-300 transition-all duration-700 ease-out ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
             >
               Contact & Directions
             </h1>
-            <p className={`text-xl md:text-2xl text-rustic-100 font-serif leading-relaxed max-w-4xl mx-auto transition-all duration-800 ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`} style={{ transitionDelay: '0.2s' }}>
+            <p className={`text-xl md:text-2xl text-rustic-100 font-serif leading-relaxed max-w-4xl mx-auto transition-all duration-700 ease-out ${isTitleVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`} style={{ transitionDelay: '0.1s' }}>
               Get in touch, find us, and join our community of music lovers
             </p>
           </div>
@@ -44,8 +46,8 @@ function ContactPage() {
               {/* Location */}
               <div 
                 ref={card1Ref}
-                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-                style={{ transitionDelay: '0.1s' }}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-700 ease-out ${isCard1Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+                style={{ transitionDelay: '0.05s' }}
               >
                 <div className="flex items-center gap-4 mb-6">
                   <div className="bg-olive-10 rounded-lg p-4 border border-terracotta-300/50">
@@ -73,8 +75,8 @@ function ContactPage() {
               {/* Social Media */}
               <div 
                 ref={card2Ref}
-                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-                style={{ transitionDelay: '0.2s' }}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-700 ease-out ${isCard2Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+                style={{ transitionDelay: '0.1s' }}
               >
                 <div className="flex items-center gap-4 mb-6">
                   <div className="bg-olive-10 rounded-lg p-4 border border-terracotta-300/50">
@@ -89,7 +91,7 @@ function ContactPage() {
                   href={instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-burnt-10 text-white px-6 py-3 rounded-lg font-semibold hover:from-purple-600 hover:to-pink-600 transition-all"
+                  className="inline-flex items-center gap-2 bg-burnt-10 text-white px-6 py-3 rounded-lg font-semibold hover:bg-terracotta-700 transition-colors"
                 >
                   <Instagram size={20} />
                   {instagram}
@@ -100,8 +102,8 @@ function ContactPage() {
               {/* Email */}
               <div 
                 ref={card3Ref}
-                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard3Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-                style={{ transitionDelay: '0.3s' }}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-700 ease-out ${isCard3Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+                style={{ transitionDelay: '0.15s' }}
               >
                 <div className="flex items-center gap-4 mb-6">
                   <div className="bg-olive-10 rounded-lg p-4 border border-terracotta-300/50">
@@ -124,24 +126,22 @@ function ContactPage() {
               {/* Hours/Info */}
               <div 
                 ref={card4Ref}
-                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-800 ${isCard4Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-                style={{ transitionDelay: '0.4s' }}
+                className={`bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl transition-all duration-700 ease-out ${isCard4Visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+                style={{ transitionDelay: '0.2s' }}
               >
-                <div className="bg-olive-50 p-8 rounded-2xl border-2 border-rustic-200/50 hover:shadow-xl">
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="bg-olive-10 rounded-lg p-4 border border-terracotta-300/50">
-                      <Clock className="text-terracotta-100" size={32} />
-                    </div>
-                    <h3 className="text-2xl font-display font-semibold text-rustic-100">Event Times</h3>
+                <div className="flex items-center gap-4 mb-6">
+                  <div className="bg-olive-10 rounded-lg p-4 border border-terracotta-300/50">
+                    <Clock className="text-terracotta-100" size={32} />
                   </div>
-                  <p className="text-rustic-100 mb-4 font-serif text-lg leading-relaxed">
-                    Shows typically start at 7:00 PM, with doors opening around 6:00 PM. 
-                    We recommend arriving early to find parking and get settled.
-                  </p>
-                  <p className="text-rustic-100 font-serif">
-                    Check our Instagram for specific show times and any schedule changes.
-                  </p>
+                  <h3 className="text-2xl font-display font-semibold text-rustic-100">Event Times</h3>
                 </div>
+                <p className="text-rustic-100 mb-4 font-serif text-lg leading-relaxed">
+                  Shows typically start at 7:00 PM, with doors opening around 6:00 PM. 
+                  We recommend arriving early to find parking and get settled.
+                </p>
+                <p className="text-rustic-100 font-serif">
+                  Check our Instagram for specific show times and any schedule changes.
+                </p>
               </div>
             </div>
           </div>
@@ -155,19 +155,17 @@ function ContactPage() {
             </h2>
             <div 
               ref={mapRef}
-              className={`rounded-2xl overflow-hidden shadow-2xl border-4 border-rustic-200/50 transition-all duration-800 ${isMapVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-              style={{ transitionDelay: '0.4s' }}
+              className={`rounded-2xl overflow-hidden shadow-2xl border-4 border-rustic-200/50 transition-all duration-700 ease-out ${isMapVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+              style={{ transitionDelay: '0.2s' }}
             >
               <iframe
                 width="100%"
                 height="600"
-                frameBorder="0"
-                scrolling="no"
-                marginHeight="0"
-                marginWidth="0"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
                 src={`https://maps.google.com/maps?q=${encodeURIComponent(venueLocation)}&output=embed`}
-                title="Venue Location"
-                className="w-full"
+                title="Map of Seattle, Washington"
+                className="w-full block border-0"
               ></iframe>
             </div>
             <div className="mt-8 text-center">

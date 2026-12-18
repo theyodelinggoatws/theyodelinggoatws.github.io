@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
+/* Fonts are loaded from index.html (with preconnect) so they don't block CSS parsing */
 
 @tailwind base;
 @tailwind components;
@@ -35,3 +35,26 @@ body {
   opacity: 0.3;
 }
 
+
+/* Visible keyboard focus for links and buttons */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #E1CB6F;
+  outline-offset: 3px;
+}
+
+/* Respect the OS "reduce motion" setting */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+}

@@ -1,6 +1,6 @@
 import { Heart, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import goatImage from '../assets/images/goat-image.jpg'
+import goatImage from '../assets/images/goat-image.webp'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
 function GoatMemorial() {
@@ -12,7 +12,7 @@ function GoatMemorial() {
       <div className="max-w-4xl mx-auto">
         <div 
           ref={headerRef}
-          className={`text-center mb-12 transition-all duration-800 ${isHeaderVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`text-center mb-12 transition-all duration-700 ease-out ${isHeaderVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
         >
           <div className="flex justify-center mb-4">
             <div className="bg-plum-100 rounded-full p-4 border-2 border-terracotta-300/50">
@@ -29,8 +29,8 @@ function GoatMemorial() {
 
         <div 
           ref={cardRef}
-          className={`bg-white/90 backdrop-blur-sm rounded-2xl shadow-xl p-8 md:p-12 border-2 border-rustic-200/50 relative overflow-hidden transition-all duration-800 ${isCardVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-          style={{ transitionDelay: '0.2s' }}
+          className={`bg-white/90 backdrop-blur-sm rounded-2xl shadow-xl p-8 md:p-12 border-2 border-rustic-200/50 relative overflow-hidden transition-all duration-700 ease-out ${isCardVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
+          style={{ transitionDelay: '0.1s' }}
         >
           {/* Decorative corner elements */}
           <div className="absolute top-0 left-0 w-20 h-20 border-t-4 border-l-4 border-terracotta-400/30 rounded-tl-2xl"></div>
@@ -40,10 +40,11 @@ function GoatMemorial() {
             {/* Image placeholder */}
             <div className="relative">
               <div className="aspect-square rounded-xl overflow-hidden shadow-lg border-2 border-rustic-200/50">
-                {/* TODO: Replace this div with your image */}
                 <img 
                   src={goatImage} 
-                  alt="The Yodeling Goat" 
+                  alt="Jane the goat" 
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -65,7 +66,7 @@ function GoatMemorial() {
           <div className="text-center mt-8">
             <Link
               to="/memorial"
-              className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
+              className="inline-flex items-center gap-2 bg-burnt-10 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-terracotta-700 transition-all shadow-lg hover:shadow-xl border-2 border-terracotta-500/50"
             >
               Read More About Jane
               <ArrowRight size={20} />
