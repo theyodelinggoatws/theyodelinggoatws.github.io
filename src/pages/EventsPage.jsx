@@ -6,19 +6,15 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation'
 import Navigation from '../components/Navigation'
 import Footer from '../components/Footer'
 
-// Import poster images 
-import poster1 from '../assets/images/posters/poster1.webp'
-import poster2 from '../assets/images/posters/poster2.webp'
-import poster3 from '../assets/images/posters/poster3.webp'
-import poster4 from '../assets/images/posters/poster4.webp'
-import poster5 from '../assets/images/posters/poster5.webp'
-import poster6 from '../assets/images/posters/poster6.webp'
-import poster7 from '../assets/images/posters/poster7.webp'
-import poster8 from '../assets/images/posters/poster8.webp'
-import poster9 from '../assets/images/posters/poster9.webp'
-import poster10 from '../assets/images/posters/poster10.webp'
-import poster11 from '../assets/images/posters/poster11.webp'
-import poster12 from '../assets/images/posters/poster12.webp'
+// Every file in posters/ named posterN.webp is picked up automatically.
+// To add a show, drop in the next number (e.g. poster20.webp); highest number shows first.
+const posterModules = import.meta.glob('../assets/images/posters/poster*.{webp,jpg,jpeg,png}', {
+  eager: true,
+  import: 'default',
+})
+const posters = Object.entries(posterModules)
+  .map(([path, image]) => ({ id: Number(path.match(/poster(\d+)\./)[1]), image }))
+  .sort((a, b) => b.id - a.id)
 
 function EventsPage() {
   usePageTitle('Events')
@@ -27,22 +23,6 @@ function EventsPage() {
   const [titleRef, isTitleVisible] = useScrollAnimation({ threshold: 0.1 })
   const posterRefs = useRef([])
   const [visiblePosters, setVisiblePosters] = useState(new Set())
-
-  // Poster images
-  const posters = [
-    { id: 12, image: poster12 },
-    { id: 11, image: poster11 },
-    { id: 10, image: poster10 },
-    { id: 9, image: poster9 },
-    { id: 8, image: poster8 },
-    { id: 7, image: poster7 },
-    { id: 6, image: poster6 },
-    { id: 5, image: poster5 },
-    { id: 4, image: poster4 },
-    { id: 3, image: poster3 },
-    { id: 2, image: poster2 },
-    { id: 1, image: poster1 },
-  ]
 
   useEffect(() => {
     const observers = posterRefs.current.map((ref, index) => {
@@ -74,7 +54,8 @@ function EventsPage() {
     const rotations = [-3, 2, -2, 3, -1.5, 2.5, -2.5, 1.5]
     const rotation = rotations[index % rotations.length]
     const offsetX = (index % 3) * 20 - 20
-    const offsetY = Math.floor(index / 3) * 15 - 15
+    // Repeat the vertical stagger every 3 rows so a long wall never drifts off the board
+    const offsetY = (Math.floor(index / 3) % 3) * 15 - 15
     
     return {
       transform: `rotate(${rotation}deg) translate(${offsetX}px, ${offsetY}px)`,
